@@ -20,6 +20,7 @@
 		D887F71029D1AC4C0087D619 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		D887F71329D1AC4C0087D619 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		D887F71529D1AC4C0087D619 /* CallCenter.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CallCenter.entitlements; sourceTree = "<group>"; };
+		D8F18BF629D1ADD200B91A31 /* CallCenterUI */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = CallCenterUI; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -36,6 +37,7 @@
 		D887F70029D1AC4B0087D619 = {
 			isa = PBXGroup;
 			children = (
+				D8F18BF629D1ADD200B91A31 /* CallCenterUI */,
 				D887F70B29D1AC4B0087D619 /* CallCenter */,
 				D887F70A29D1AC4B0087D619 /* Products */,
 			);
