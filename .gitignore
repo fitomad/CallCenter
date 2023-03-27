@@ -5,6 +5,9 @@
 # macOS file system
 .DS_Store
 
+# Xcode project configuration
+*.xcconfig
+
 ## User settings
 xcuserdata/
 
