@@ -21,6 +21,7 @@
 		D887F71329D1AC4C0087D619 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		D887F71529D1AC4C0087D619 /* CallCenter.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CallCenter.entitlements; sourceTree = "<group>"; };
 		D8F18BF629D1ADD200B91A31 /* CallCenterUI */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = CallCenterUI; sourceTree = "<group>"; };
+		D8F18BFF29D1AFEC00B91A31 /* app.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = app.xcconfig; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -54,9 +55,11 @@
 		D887F70B29D1AC4B0087D619 /* CallCenter */ = {
 			isa = PBXGroup;
 			children = (
-				D887F70C29D1AC4B0087D619 /* CallCenterApp.swift */,
+				D8F18BFA29D1AEB300B91A31 /* Data */,
+				D8F18BF929D1AEAD00B91A31 /* Domain */,
+				D8F18BF829D1AEA200B91A31 /* Presentation */,
+				D8F18BF729D1AE8400B91A31 /* Application */,
 				D887F70E29D1AC4B0087D619 /* ContentView.swift */,
-				D887F71029D1AC4C0087D619 /* Assets.xcassets */,
 				D887F71529D1AC4C0087D619 /* CallCenter.entitlements */,
 				D887F71229D1AC4C0087D619 /* Preview Content */,
 			);
@@ -69,6 +72,61 @@
 				D887F71329D1AC4C0087D619 /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		D8F18BF729D1AE8400B91A31 /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				D8F18BFD29D1AF4400B91A31 /* Configuration */,
+				D887F70C29D1AC4B0087D619 /* CallCenterApp.swift */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		D8F18BF829D1AEA200B91A31 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				D8F18BFC29D1AECD00B91A31 /* Resources */,
+				D8F18BFB29D1AEC600B91A31 /* Scenes */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		D8F18BF929D1AEAD00B91A31 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		D8F18BFA29D1AEB300B91A31 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		D8F18BFB29D1AEC600B91A31 /* Scenes */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Scenes;
+			sourceTree = "<group>";
+		};
+		D8F18BFC29D1AECD00B91A31 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D887F71029D1AC4C0087D619 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		D8F18BFD29D1AF4400B91A31 /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				D8F18BFF29D1AFEC00B91A31 /* app.xcconfig */,
+			);
+			path = Configuration;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
