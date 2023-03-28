@@ -11,7 +11,7 @@ import SwiftUI
 struct CallCenterApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            CallCenterView()
         }
     }
 }

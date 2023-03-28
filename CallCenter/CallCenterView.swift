@@ -7,20 +7,20 @@
 
 import SwiftUI
 
-struct ContentView: View {
+struct CallCenterView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundColor(.accentColor)
-            Text("Hello, world!")
+        NavigationSplitView {
+            Text("sidebar")
+        } content: {
+            Text("content")
+        } detail: {
+            Text("detail")
         }
-        .padding()
     }
 }
 
 struct ContentView_Previews: PreviewProvider {
     static var previews: some View {
-        ContentView()
+        CallCenterView()
     }
 }

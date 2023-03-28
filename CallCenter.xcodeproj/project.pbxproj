@@ -8,7 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		D887F70D29D1AC4B0087D619 /* CallCenterApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D887F70C29D1AC4B0087D619 /* CallCenterApp.swift */; };
-		D887F70F29D1AC4B0087D619 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D887F70E29D1AC4B0087D619 /* ContentView.swift */; };
+		D887F70F29D1AC4B0087D619 /* CallCenterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D887F70E29D1AC4B0087D619 /* CallCenterView.swift */; };
 		D887F71129D1AC4C0087D619 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D887F71029D1AC4C0087D619 /* Assets.xcassets */; };
 		D887F71429D1AC4C0087D619 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D887F71329D1AC4C0087D619 /* Preview Assets.xcassets */; };
 /* End PBXBuildFile section */
@@ -16,7 +16,7 @@
 /* Begin PBXFileReference section */
 		D887F70929D1AC4B0087D619 /* CallCenter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CallCenter.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D887F70C29D1AC4B0087D619 /* CallCenterApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallCenterApp.swift; sourceTree = "<group>"; };
-		D887F70E29D1AC4B0087D619 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		D887F70E29D1AC4B0087D619 /* CallCenterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallCenterView.swift; sourceTree = "<group>"; };
 		D887F71029D1AC4C0087D619 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		D887F71329D1AC4C0087D619 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		D887F71529D1AC4C0087D619 /* CallCenter.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = CallCenter.entitlements; sourceTree = "<group>"; };
@@ -59,7 +59,7 @@
 				D8F18BF929D1AEAD00B91A31 /* Domain */,
 				D8F18BF829D1AEA200B91A31 /* Presentation */,
 				D8F18BF729D1AE8400B91A31 /* Application */,
-				D887F70E29D1AC4B0087D619 /* ContentView.swift */,
+				D887F70E29D1AC4B0087D619 /* CallCenterView.swift */,
 				D887F71529D1AC4C0087D619 /* CallCenter.entitlements */,
 				D887F71229D1AC4C0087D619 /* Preview Content */,
 			);
@@ -199,7 +199,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D887F70F29D1AC4B0087D619 /* ContentView.swift in Sources */,
+				D887F70F29D1AC4B0087D619 /* CallCenterView.swift in Sources */,
 				D887F70D29D1AC4B0087D619 /* CallCenterApp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
