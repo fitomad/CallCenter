@@ -10,11 +10,11 @@ import SwiftUI
 struct CallCenterView: View {
     var body: some View {
         NavigationSplitView {
-            Text("sidebar")
+            SidebarView()
         } content: {
-            Text("content")
+            PhoneCallList()
         } detail: {
-            Text("detail")
+            PhoneCallDetail()
         }
     }
 }
