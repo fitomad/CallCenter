@@ -13,7 +13,7 @@ final class UserLoaderTests: XCTestCase {
         let expectation = self.expectation(description: "Load users from JSON")
         
         do {
-            let userLoader = UserLoader()
+            let userLoader = CallCenterLoader()
             let users = try userLoader.loadUsers()
             
             XCTAssertEqual(users.count, 10)
@@ -30,4 +30,18 @@ final class UserLoaderTests: XCTestCase {
         }
     }
 
+    func testLoadPhoneCalls() throws {
+        let expectation = self.expectation(description: "Load phone calls from JSON")
+        
+        do {
+            let userLoader = CallCenterLoader()
+            let phoneCalls = try userLoader.loadPhoneCalls()
+            
+            XCTAssertEqual(phoneCalls.count, 100)
+        } catch let error {
+            XCTFail(error.localizedDescription)
+        }
+        
+        self.wait(for: [ expectation ], timeout: 5.0)
+    }
 }
