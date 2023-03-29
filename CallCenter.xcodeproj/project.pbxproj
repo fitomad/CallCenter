@@ -22,7 +22,22 @@
 		D8CF593129D425F500A0A7B5 /* CallCenterUI in Embed Frameworks */ = {isa = PBXBuildFile; productRef = D8CF592F29D425F500A0A7B5 /* CallCenterUI */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		D8CF593429D4275400A0A7B5 /* UserAvatar.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D8CF593329D4275400A0A7B5 /* UserAvatar.xcassets */; };
 		D8E6A5E929D485BF00320FBD /* users.json in Resources */ = {isa = PBXBuildFile; fileRef = D8E6A5E829D485BF00320FBD /* users.json */; };
+		D8E6A5EC29D4867C00320FBD /* UserDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8E6A5EB29D4867C00320FBD /* UserDTO.swift */; };
+		D8E6A5EE29D487B800320FBD /* UserLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8E6A5ED29D487B800320FBD /* UserLoader.swift */; };
+		D8E6A5F029D4899D00320FBD /* UserError.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8E6A5EF29D4899D00320FBD /* UserError.swift */; };
+		D8E6A5F829D48A6000320FBD /* CallCenterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8E6A5F729D48A6000320FBD /* CallCenterTests.swift */; };
+		D8E6A60029D48A8600320FBD /* UserLoaderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8E6A5FF29D48A8600320FBD /* UserLoaderTests.swift */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D8E6A5F929D48A6000320FBD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D887F70129D1AC4B0087D619 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D887F70829D1AC4B0087D619;
+			remoteInfo = CallCenter;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
 		D8CF593229D425F500A0A7B5 /* Embed Frameworks */ = {
@@ -54,6 +69,12 @@
 		D89FD88029D3003A00E9FC2F /* AgentCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentCell.swift; sourceTree = "<group>"; };
 		D8CF593329D4275400A0A7B5 /* UserAvatar.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = UserAvatar.xcassets; sourceTree = "<group>"; };
 		D8E6A5E829D485BF00320FBD /* users.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = users.json; sourceTree = "<group>"; };
+		D8E6A5EB29D4867C00320FBD /* UserDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserDTO.swift; sourceTree = "<group>"; };
+		D8E6A5ED29D487B800320FBD /* UserLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserLoader.swift; sourceTree = "<group>"; };
+		D8E6A5EF29D4899D00320FBD /* UserError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserError.swift; sourceTree = "<group>"; };
+		D8E6A5F529D48A6000320FBD /* CallCenterTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CallCenterTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D8E6A5F729D48A6000320FBD /* CallCenterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallCenterTests.swift; sourceTree = "<group>"; };
+		D8E6A5FF29D48A8600320FBD /* UserLoaderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserLoaderTests.swift; sourceTree = "<group>"; };
 		D8F18BF629D1ADD200B91A31 /* CallCenterUI */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = CallCenterUI; sourceTree = "<group>"; };
 		D8F18BFF29D1AFEC00B91A31 /* app.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = app.xcconfig; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -67,6 +88,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		D8E6A5F229D48A6000320FBD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -75,6 +103,7 @@
 			children = (
 				D8F18BF629D1ADD200B91A31 /* CallCenterUI */,
 				D887F70B29D1AC4B0087D619 /* CallCenter */,
+				D8E6A5F629D48A6000320FBD /* CallCenterTests */,
 				D887F70A29D1AC4B0087D619 /* Products */,
 				D8CF592E29D425F500A0A7B5 /* Frameworks */,
 			);
@@ -84,6 +113,7 @@
 			isa = PBXGroup;
 			children = (
 				D887F70929D1AC4B0087D619 /* CallCenter.app */,
+				D8E6A5F529D48A6000320FBD /* CallCenterTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -189,7 +219,9 @@
 		D8E6A5E629D4859400320FBD /* Users */ = {
 			isa = PBXGroup;
 			children = (
+				D8E6A5EA29D4866C00320FBD /* Model */,
 				D8E6A5E729D4859D00320FBD /* Resources */,
+				D8E6A5ED29D487B800320FBD /* UserLoader.swift */,
 			);
 			path = Users;
 			sourceTree = "<group>";
@@ -200,6 +232,39 @@
 				D8E6A5E829D485BF00320FBD /* users.json */,
 			);
 			path = Resources;
+			sourceTree = "<group>";
+		};
+		D8E6A5EA29D4866C00320FBD /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				D8E6A5EB29D4867C00320FBD /* UserDTO.swift */,
+				D8E6A5EF29D4899D00320FBD /* UserError.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		D8E6A5F629D48A6000320FBD /* CallCenterTests */ = {
+			isa = PBXGroup;
+			children = (
+				D8E6A5FE29D48A6A00320FBD /* Data */,
+				D8E6A5F729D48A6000320FBD /* CallCenterTests.swift */,
+			);
+			path = CallCenterTests;
+			sourceTree = "<group>";
+		};
+		D8E6A5FE29D48A6A00320FBD /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				D8E6A5FF29D48A8600320FBD /* UserLoaderTests.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		D8E6A60129D48BA900320FBD /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Repositories;
 			sourceTree = "<group>";
 		};
 		D8F18BF729D1AE8400B91A31 /* Application */ = {
@@ -230,6 +295,7 @@
 		D8F18BFA29D1AEB300B91A31 /* Data */ = {
 			isa = PBXGroup;
 			children = (
+				D8E6A60129D48BA900320FBD /* Repositories */,
 				D8E6A5E529D4858000320FBD /* Storage */,
 			);
 			path = Data;
@@ -286,6 +352,24 @@
 			productReference = D887F70929D1AC4B0087D619 /* CallCenter.app */;
 			productType = "com.apple.product-type.application";
 		};
+		D8E6A5F429D48A6000320FBD /* CallCenterTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D8E6A5FB29D48A6000320FBD /* Build configuration list for PBXNativeTarget "CallCenterTests" */;
+			buildPhases = (
+				D8E6A5F129D48A6000320FBD /* Sources */,
+				D8E6A5F229D48A6000320FBD /* Frameworks */,
+				D8E6A5F329D48A6000320FBD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D8E6A5FA29D48A6000320FBD /* PBXTargetDependency */,
+			);
+			name = CallCenterTests;
+			productName = CallCenterTests;
+			productReference = D8E6A5F529D48A6000320FBD /* CallCenterTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -298,6 +382,10 @@
 				TargetAttributes = {
 					D887F70829D1AC4B0087D619 = {
 						CreatedOnToolsVersion = 14.2;
+					};
+					D8E6A5F429D48A6000320FBD = {
+						CreatedOnToolsVersion = 14.2;
+						TestTargetID = D887F70829D1AC4B0087D619;
 					};
 				};
 			};
@@ -315,6 +403,7 @@
 			projectRoot = "";
 			targets = (
 				D887F70829D1AC4B0087D619 /* CallCenter */,
+				D8E6A5F429D48A6000320FBD /* CallCenterTests */,
 			);
 		};
 /* End PBXProject section */
@@ -328,6 +417,13 @@
 				D8CF593429D4275400A0A7B5 /* UserAvatar.xcassets in Resources */,
 				D887F71429D1AC4C0087D619 /* Preview Assets.xcassets in Resources */,
 				D887F71129D1AC4C0087D619 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8E6A5F329D48A6000320FBD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -346,11 +442,31 @@
 				D887F70D29D1AC4B0087D619 /* CallCenterApp.swift in Sources */,
 				D89FD88129D3003A00E9FC2F /* AgentCell.swift in Sources */,
 				D89FD87D29D2F8EB00E9FC2F /* PhoneCallDetailViewModel.swift in Sources */,
+				D8E6A5EC29D4867C00320FBD /* UserDTO.swift in Sources */,
 				D89FD87029D2F68E00E9FC2F /* SidebarView.swift in Sources */,
+				D8E6A5EE29D487B800320FBD /* UserLoader.swift in Sources */,
+				D8E6A5F029D4899D00320FBD /* UserError.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8E6A5F129D48A6000320FBD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D8E6A5F829D48A6000320FBD /* CallCenterTests.swift in Sources */,
+				D8E6A60029D48A8600320FBD /* UserLoaderTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D8E6A5FA29D48A6000320FBD /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D887F70829D1AC4B0087D619 /* CallCenter */;
+			targetProxy = D8E6A5F929D48A6000320FBD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		D887F71629D1AC4C0087D619 /* Debug */ = {
@@ -522,6 +638,42 @@
 			};
 			name = Release;
 		};
+		D8E6A5FC29D48A6000320FBD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = P8RCF8HS85;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.globant.CallCenterTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CallCenter.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CallCenter";
+			};
+			name = Debug;
+		};
+		D8E6A5FD29D48A6000320FBD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = P8RCF8HS85;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.globant.CallCenterTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CallCenter.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CallCenter";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -539,6 +691,15 @@
 			buildConfigurations = (
 				D887F71929D1AC4C0087D619 /* Debug */,
 				D887F71A29D1AC4C0087D619 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D8E6A5FB29D48A6000320FBD /* Build configuration list for PBXNativeTarget "CallCenterTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D8E6A5FC29D48A6000320FBD /* Debug */,
+				D8E6A5FD29D48A6000320FBD /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
