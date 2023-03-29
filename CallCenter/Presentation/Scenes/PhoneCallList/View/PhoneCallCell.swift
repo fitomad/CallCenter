@@ -6,15 +6,76 @@
 //
 
 import SwiftUI
+import CallCenterUI
 
 struct PhoneCallCell: View {
+    let model: PhoneCallCell.Model
+    
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        HStack(alignment: .center, spacing: 16.0) {
+            Avatar(from: .resource(name: "Isabel"))
+                .status(.offline)
+                .frame(width: 60.0)
+            
+            VStack(alignment: .leading, spacing: 8.0) {
+                nameLine
+                
+                Text(model.overview)
+                    .textStyle(.note)
+                    .lineLimit(2)
+                    .foregroundColor(.secondary)
+                
+                callDetails
+            }
+        }
+    }
+    
+    private var nameLine: some View {
+        HStack(alignment: .center) {
+            Text(model.name)
+                .textStyle(size: .regular, weight: .bold)
+            
+            Spacer()
+            
+            Text(model.createdAt)
+                .textStyle(.note)
+                .foregroundColor(.secondary)
+        }
+    }
+    
+    private var callDetails: some View {
+        HStack(alignment: .center) {
+            Label(model.createdAt, systemImage: "calendar")
+                .font(.footnote)
+                .foregroundColor(.secondary)
+            
+            Spacer()
+            
+            Label(model.duration.formatted(), systemImage: "timer")
+                .font(.footnote)
+                .foregroundColor(.secondary)
+        }
+    }
+}
+
+extension PhoneCallCell {
+    struct Model {
+        let name: String
+        let avatar: String
+        let overview: String
+        let createdAt: String
+        let duration: Duration
     }
 }
 
 struct PhoneCallCell_Previews: PreviewProvider {
     static var previews: some View {
-        PhoneCallCell()
+        let testModel = PhoneCallCell.Model(name: "Adolfo Vera Blasco",
+                                            avatar: "Adam",
+                                            overview: "Esta es una llamada de test para probar la celda de las llamadas telefónicas",
+                                            createdAt: "16/08/2023",
+                                            duration: .seconds(450.0))
+        
+        PhoneCallCell(model: testModel)
     }
 }

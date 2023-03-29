@@ -9,7 +9,23 @@ import SwiftUI
 
 struct SidebarView: View {
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        NavigationStack {
+            List {
+                Section("Operations") {
+                    Label("Phone Calls", systemImage: "phone")
+                        .font(.body)
+                }
+                
+                
+            }
+            .listStyle(.sidebar)
+            
+            Spacer()
+            
+            AgentCell()
+                .padding(16.0)
+                
+        }
     }
 }
 
