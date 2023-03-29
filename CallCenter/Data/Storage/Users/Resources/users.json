@@ -1,0 +1,52 @@
+[
+    {
+        "id": 0,
+        "name": "Steven Stark",
+        "avatar": "Adam"
+    },
+    {
+        "id": 1,
+        "name": "Matthew Collins",
+        "avatar": "Alfonso"
+    },
+    {
+        "id": 2,
+        "name": "Juan Rodriguez",
+        "avatar": "Carlos"
+    },
+    {
+        "id": 3,
+        "name": "Glenn Smith",
+        "avatar": "Hugo"
+    },
+    {
+        "id": 4,
+        "name": "David Ramos",
+        "avatar": "Juan"
+    },
+    {
+        "id": 5,
+        "name": "Emma Carter",
+        "avatar": "Gloria"
+    },
+    {
+        "id": 6,
+        "name": "Angela Phillips",
+        "avatar": "Mary"
+    },
+    {
+        "id": 7,
+        "name": "Jo Miller",
+        "avatar": "Noelia"
+    },
+    {
+        "id": 8,
+        "name": "Angelica Guerrero",
+        "avatar": "Paloma"
+    },
+    {
+        "id": 9,
+        "name": "Yvonne West",
+        "avatar": "Susana"
+    }
+]

@@ -21,6 +21,7 @@
 		D8CF593029D425F500A0A7B5 /* CallCenterUI in Frameworks */ = {isa = PBXBuildFile; productRef = D8CF592F29D425F500A0A7B5 /* CallCenterUI */; };
 		D8CF593129D425F500A0A7B5 /* CallCenterUI in Embed Frameworks */ = {isa = PBXBuildFile; productRef = D8CF592F29D425F500A0A7B5 /* CallCenterUI */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		D8CF593429D4275400A0A7B5 /* UserAvatar.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D8CF593329D4275400A0A7B5 /* UserAvatar.xcassets */; };
+		D8E6A5E929D485BF00320FBD /* users.json in Resources */ = {isa = PBXBuildFile; fileRef = D8E6A5E829D485BF00320FBD /* users.json */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXCopyFilesBuildPhase section */
@@ -52,6 +53,7 @@
 		D89FD87E29D2F97D00E9FC2F /* DefaultPhoneCallDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultPhoneCallDetailViewModel.swift; sourceTree = "<group>"; };
 		D89FD88029D3003A00E9FC2F /* AgentCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AgentCell.swift; sourceTree = "<group>"; };
 		D8CF593329D4275400A0A7B5 /* UserAvatar.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = UserAvatar.xcassets; sourceTree = "<group>"; };
+		D8E6A5E829D485BF00320FBD /* users.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = users.json; sourceTree = "<group>"; };
 		D8F18BF629D1ADD200B91A31 /* CallCenterUI */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = CallCenterUI; sourceTree = "<group>"; };
 		D8F18BFF29D1AFEC00B91A31 /* app.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = app.xcconfig; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -176,6 +178,30 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
+		D8E6A5E529D4858000320FBD /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				D8E6A5E629D4859400320FBD /* Users */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		D8E6A5E629D4859400320FBD /* Users */ = {
+			isa = PBXGroup;
+			children = (
+				D8E6A5E729D4859D00320FBD /* Resources */,
+			);
+			path = Users;
+			sourceTree = "<group>";
+		};
+		D8E6A5E729D4859D00320FBD /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				D8E6A5E829D485BF00320FBD /* users.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
 		D8F18BF729D1AE8400B91A31 /* Application */ = {
 			isa = PBXGroup;
 			children = (
@@ -204,6 +230,7 @@
 		D8F18BFA29D1AEB300B91A31 /* Data */ = {
 			isa = PBXGroup;
 			children = (
+				D8E6A5E529D4858000320FBD /* Storage */,
 			);
 			path = Data;
 			sourceTree = "<group>";
@@ -297,6 +324,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D8E6A5E929D485BF00320FBD /* users.json in Resources */,
 				D8CF593429D4275400A0A7B5 /* UserAvatar.xcassets in Resources */,
 				D887F71429D1AC4C0087D619 /* Preview Assets.xcassets in Resources */,
 				D887F71129D1AC4C0087D619 /* Assets.xcassets in Resources */,
