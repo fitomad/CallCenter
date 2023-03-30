@@ -13,9 +13,10 @@ struct PhoneCallCell: View {
     
     var body: some View {
         HStack(alignment: .center, spacing: 16.0) {
-            Avatar(from: .resource(name: "Isabel"))
+            Avatar(from: .resource(name: model.avatar))
                 .status(.offline)
-                .frame(width: 60.0)
+                .frame(width: 70.0)
+                
             
             VStack(alignment: .leading, spacing: 8.0) {
                 nameLine
@@ -51,20 +52,26 @@ struct PhoneCallCell: View {
             
             Spacer()
             
-            Label(model.duration.formatted(), systemImage: "timer")
+            Label(model.duration, systemImage: "timer")
                 .font(.footnote)
                 .foregroundColor(.secondary)
+            
+            Spacer()
         }
     }
 }
 
 extension PhoneCallCell {
-    struct Model {
+    struct Model: Identifiable {
         let name: String
         let avatar: String
         let overview: String
         let createdAt: String
-        let duration: Duration
+        let duration: String
+        
+        var id: String {
+            return "\(self.name)#\(self.createdAt)#\(self.duration)"
+        }
     }
 }
 
@@ -74,7 +81,7 @@ struct PhoneCallCell_Previews: PreviewProvider {
                                             avatar: "Adam",
                                             overview: "Esta es una llamada de test para probar la celda de las llamadas telefónicas",
                                             createdAt: "16/08/2023",
-                                            duration: .seconds(450.0))
+                                            duration: "13 min")
         
         PhoneCallCell(model: testModel)
     }

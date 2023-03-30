@@ -19,7 +19,7 @@ struct AgentCell: View {
                 Text("John Appleseed")
                     .textStyle(.body)
                 
-                Text("LEVEL SENIOR AGENT")
+                Text("Senior Agent")
                     .textStyle(.note)
             }
             

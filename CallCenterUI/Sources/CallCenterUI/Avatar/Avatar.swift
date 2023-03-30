@@ -14,6 +14,7 @@ public struct Avatar: View {
     public var body: some View {
         sourcedImage
             .clipShape(Circle())
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
     }
     
     public init(from source: Avatar.Source) {
@@ -45,7 +46,7 @@ public struct Avatar: View {
         image
             .renderingMode(.original)
             .resizable()
-            .aspectRatio(1/1, contentMode: .fill)
+            .aspectRatio(1/1, contentMode: .fit)
     }
 }
 

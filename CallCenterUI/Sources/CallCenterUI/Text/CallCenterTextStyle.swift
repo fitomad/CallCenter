@@ -15,8 +15,8 @@ public struct CallCenterTextStyle: ViewModifier {
     
     private var fontSize: CGFloat {
         switch size {
-            case .extraExtraLarge: return 20
-            case .extraLarge: return 18
+            case .extraExtraLarge: return 30
+            case .extraLarge: return 24
             case .large: return 16
             case .regular: return 14
             case .small : return 12

@@ -8,8 +8,23 @@
 import SwiftUI
 
 struct PhoneCallList: View {
+    @ObservedObject private var viewModel = DIManager.makePhoneCallListDependencies()
+    
     var body: some View {
-        Text(/*@START_MENU_TOKEN@*/"Hello, World!"/*@END_MENU_TOKEN@*/)
+        List {
+            Text("Phone Calls")
+                .font(.largeTitle)
+                .fontWeight(.bold)
+            
+            ForEach(viewModel.phoneCallRecords) { record in
+                PhoneCallCell(model: record)
+                    .padding(.vertical, 8)
+                    .padding(.horizontal, 8)
+            }
+        }
+        .onAppear {
+            try? viewModel.getPhoneCallList()
+        }
     }
 }
 

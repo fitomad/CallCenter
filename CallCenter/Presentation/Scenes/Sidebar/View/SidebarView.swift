@@ -13,7 +13,13 @@ struct SidebarView: View {
             List {
                 Section("Operations") {
                     Label("Phone Calls", systemImage: "phone")
-                        .font(.body)
+                        .font(.headline)
+                    
+                }
+                
+                Section("Clients") {
+                    Label("My clients", systemImage: "person")
+                        .font(.headline)
                 }
                 
                 

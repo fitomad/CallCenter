@@ -21,6 +21,8 @@ final class UserLoaderTests: XCTestCase {
             XCTFail(error.localizedDescription)
         }
         
+        expectation.fulfill()
+        
         self.wait(for: [ expectation ], timeout: 5.0)
     }
 
@@ -41,6 +43,8 @@ final class UserLoaderTests: XCTestCase {
         } catch let error {
             XCTFail(error.localizedDescription)
         }
+        
+        expectation.fulfill()
         
         self.wait(for: [ expectation ], timeout: 5.0)
     }
