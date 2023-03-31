@@ -23,6 +23,15 @@ public enum Status {
                 return .black.opacity(0.0)
         }
     }
+    
+    var strokeColor: Color {
+        switch self {
+            case .none:
+                return .white.opacity(0.0)
+            default:
+                return .white
+        }
+    }
 }
 
 public struct AvatarStatusModifier: ViewModifier {
@@ -37,7 +46,7 @@ public struct AvatarStatusModifier: ViewModifier {
             .overlay(alignment: .topTrailing) {
                 GeometryReader { metrics in
                     Circle()
-                        .strokeBorder(.white, lineWidth: 4.0)
+                        .strokeBorder(self.status.strokeColor, lineWidth: 4.0)
                         .background(Circle().fill(self.status.associattedColor))
                         .offset(x: (metrics.size.width / 1.5))
                         .frame(width: 20, height: 20)

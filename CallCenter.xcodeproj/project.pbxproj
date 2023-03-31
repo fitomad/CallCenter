@@ -7,6 +7,10 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		91934EBF29D735E90090A95C /* ClientCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91934EBE29D735E90090A95C /* ClientCell.swift */; };
+		91934EC129D735FD0090A95C /* ClientList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91934EC029D735FD0090A95C /* ClientList.swift */; };
+		91934EC429D737E00090A95C /* ClientListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91934EC329D737E00090A95C /* ClientListViewModel.swift */; };
+		91934EC629D73B3A0090A95C /* DefaultClientListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91934EC529D73B3A0090A95C /* DefaultClientListViewModel.swift */; };
 		D855942329D5C7D50015D18B /* PhoneCallListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D855942229D5C7D50015D18B /* PhoneCallListViewModel.swift */; };
 		D855942529D5C83D0015D18B /* DefaultPhoneCallListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D855942429D5C83D0015D18B /* DefaultPhoneCallListViewModel.swift */; };
 		D855942929D5CC6F0015D18B /* DIManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D855942829D5CC6F0015D18B /* DIManager.swift */; };
@@ -76,6 +80,10 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		91934EBE29D735E90090A95C /* ClientCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientCell.swift; sourceTree = "<group>"; };
+		91934EC029D735FD0090A95C /* ClientList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientList.swift; sourceTree = "<group>"; };
+		91934EC329D737E00090A95C /* ClientListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientListViewModel.swift; sourceTree = "<group>"; };
+		91934EC529D73B3A0090A95C /* DefaultClientListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultClientListViewModel.swift; sourceTree = "<group>"; };
 		D855942229D5C7D50015D18B /* PhoneCallListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneCallListViewModel.swift; sourceTree = "<group>"; };
 		D855942429D5C83D0015D18B /* DefaultPhoneCallListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultPhoneCallListViewModel.swift; sourceTree = "<group>"; };
 		D855942829D5CC6F0015D18B /* DIManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DIManager.swift; sourceTree = "<group>"; };
@@ -141,6 +149,33 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		91934EBC29D735C60090A95C /* ClientList */ = {
+			isa = PBXGroup;
+			children = (
+				91934EC229D737D10090A95C /* ViewModel */,
+				91934EBD29D735D30090A95C /* View */,
+			);
+			path = ClientList;
+			sourceTree = "<group>";
+		};
+		91934EBD29D735D30090A95C /* View */ = {
+			isa = PBXGroup;
+			children = (
+				91934EBE29D735E90090A95C /* ClientCell.swift */,
+				91934EC029D735FD0090A95C /* ClientList.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		91934EC229D737D10090A95C /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				91934EC329D737E00090A95C /* ClientListViewModel.swift */,
+				91934EC529D73B3A0090A95C /* DefaultClientListViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
 		D855942129D5C7BA0015D18B /* ViewModel */ = {
 			isa = PBXGroup;
 			children = (
@@ -454,6 +489,7 @@
 		D8F18BFB29D1AEC600B91A31 /* Scenes */ = {
 			isa = PBXGroup;
 			children = (
+				91934EBC29D735C60090A95C /* ClientList */,
 				D855942E29D5DF190015D18B /* Main */,
 				D89FD87729D2F8A600E9FC2F /* PhoneCallDetail */,
 				D89FD87129D2F78200E9FC2F /* PhoneCallList */,
@@ -588,10 +624,12 @@
 			buildActionMask = 2147483647;
 			files = (
 				D8E6A60429D48D0100320FBD /* User.swift in Sources */,
+				91934EBF29D735E90090A95C /* ClientCell.swift in Sources */,
 				D8E6A62629D49BBF00320FBD /* PhoneCallRecord.swift in Sources */,
 				D89FD87429D2F79F00E9FC2F /* PhoneCallList.swift in Sources */,
 				D855943129D5E2D90015D18B /* PhoneCallResume.swift in Sources */,
 				D887F70F29D1AC4B0087D619 /* CallCenterView.swift in Sources */,
+				91934EC129D735FD0090A95C /* ClientList.swift in Sources */,
 				D89FD87F29D2F97D00E9FC2F /* DefaultPhoneCallDetailViewModel.swift in Sources */,
 				D89FD87629D2F7B600E9FC2F /* PhoneCallCell.swift in Sources */,
 				D89FD87B29D2F8D400E9FC2F /* PhoneCallDetail.swift in Sources */,
@@ -599,8 +637,10 @@
 				D887F70D29D1AC4B0087D619 /* CallCenterApp.swift in Sources */,
 				D8E6A61B29D4973D00320FBD /* PhoneCallListRepository.swift in Sources */,
 				D89FD88129D3003A00E9FC2F /* AgentCell.swift in Sources */,
+				91934EC629D73B3A0090A95C /* DefaultClientListViewModel.swift in Sources */,
 				D89FD87D29D2F8EB00E9FC2F /* PhoneCallDetailViewModel.swift in Sources */,
 				D8E6A5EC29D4867C00320FBD /* UserDTO.swift in Sources */,
+				91934EC429D737E00090A95C /* ClientListViewModel.swift in Sources */,
 				D855942529D5C83D0015D18B /* DefaultPhoneCallListViewModel.swift in Sources */,
 				D8E6A61929D4945000320FBD /* DateFormatter+User.swift in Sources */,
 				D8E6A61129D48FE500320FBD /* CallCenterError.swift in Sources */,
@@ -763,7 +803,7 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"CallCenter/Preview Content\"";
-				DEVELOPMENT_TEAM = P8RCF8HS85;
+				DEVELOPMENT_TEAM = KQUX9WVW3M;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
@@ -791,7 +831,7 @@
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"CallCenter/Preview Content\"";
-				DEVELOPMENT_TEAM = P8RCF8HS85;
+				DEVELOPMENT_TEAM = KQUX9WVW3M;
 				ENABLE_HARDENED_RUNTIME = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;

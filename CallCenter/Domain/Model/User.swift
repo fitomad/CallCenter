@@ -11,4 +11,5 @@ struct User: Identifiable {
     let id: Int
     let name: String
     let avatarId: String
+    let phoneNumber: String
 }

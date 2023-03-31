@@ -18,7 +18,8 @@ final class StorageUserListRepository: UserListRepository {
         let users = dtoUsers.map { dtoUser in
             User(id: dtoUser.id,
                  name: dtoUser.name,
-                 avatarId: dtoUser.avatarId)
+                 avatarId: dtoUser.avatarId,
+                 phoneNumber: dtoUser.phoneNumber)
         }
         
         return users

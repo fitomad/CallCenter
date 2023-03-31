@@ -9,13 +9,22 @@ import Foundation
 
 final class DIManager {
     static func makePhoneCallListDependencies() -> DefaultPhoneCallListViewModel {
-        // repos
         let phoneCallRepository = StoragePhoneCallListRepository()
         let userRepository = StorageUserListRepository()
-        // use case
+
         let useCase = DefaultGetPhoneCallList(userRepository: userRepository, phoneCallRepository: phoneCallRepository)
-        // view model
+
         let viewModel = DefaultPhoneCallListViewModel(useCase: useCase)
+        
+        return viewModel
+    }
+    
+    static func makeUserListDependencies() -> DefaultClientListViewModel {
+        let userRepository = StorageUserListRepository()
+  
+        let useCase = DefaultGetUserList(repository: userRepository)
+        // view model
+        let viewModel = DefaultClientListViewModel(useCase: useCase)
         
         return viewModel
     }

@@ -30,7 +30,8 @@ final class DefaultGetPhoneCallList: GetPhoneCallList {
             
             let user = User(id: dtoUser.id,
                             name: dtoUser.name,
-                            avatarId: dtoUser.avatarId)
+                            avatarId: dtoUser.avatarId,
+                            phoneNumber: dtoUser.phoneNumber)
             
             let record = PhoneCallRecord(phoneCall: dtoPhoneCall, user: user)
             

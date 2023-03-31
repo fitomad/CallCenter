@@ -22,6 +22,8 @@ struct PhoneCallList: View {
                     .padding(.horizontal, 8)
             }
         }
+        .navigationTitle("Phone calls")
+        .navigationSubtitle("\(viewModel.phoneCallRecords.count) records availables")
         .onAppear {
             try? viewModel.getPhoneCallList()
         }
