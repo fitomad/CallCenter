@@ -7,10 +7,16 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		9167168A29DA1AD000FCA20E /* ChatGPT.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9167168929DA1AD000FCA20E /* ChatGPT.swift */; };
+		9167168E29DA1C1900FCA20E /* PhoneCallResumeUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9167168D29DA1C1900FCA20E /* PhoneCallResumeUseCase.swift */; };
+		9167169029DA1C3D00FCA20E /* DefaultPhoneCallResumeUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9167168F29DA1C3D00FCA20E /* DefaultPhoneCallResumeUseCase.swift */; };
+		9167169229DA1D8900FCA20E /* PhoneCallResumeRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9167169129DA1D8900FCA20E /* PhoneCallResumeRepository.swift */; };
+		9167169429DA1DDF00FCA20E /* ChatGPTPhoneCallResumeRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9167169329DA1DDF00FCA20E /* ChatGPTPhoneCallResumeRepository.swift */; };
 		91934EBF29D735E90090A95C /* ClientCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91934EBE29D735E90090A95C /* ClientCell.swift */; };
 		91934EC129D735FD0090A95C /* ClientList.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91934EC029D735FD0090A95C /* ClientList.swift */; };
 		91934EC429D737E00090A95C /* ClientListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91934EC329D737E00090A95C /* ClientListViewModel.swift */; };
 		91934EC629D73B3A0090A95C /* DefaultClientListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91934EC529D73B3A0090A95C /* DefaultClientListViewModel.swift */; };
+		91EE481329D9C06C00B6D9FA /* PhoneCallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91EE481229D9C06C00B6D9FA /* PhoneCallView.swift */; };
 		D855942329D5C7D50015D18B /* PhoneCallListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D855942229D5C7D50015D18B /* PhoneCallListViewModel.swift */; };
 		D855942529D5C83D0015D18B /* DefaultPhoneCallListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D855942429D5C83D0015D18B /* DefaultPhoneCallListViewModel.swift */; };
 		D855942929D5CC6F0015D18B /* DIManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D855942829D5CC6F0015D18B /* DIManager.swift */; };
@@ -80,10 +86,16 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		9167168929DA1AD000FCA20E /* ChatGPT.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatGPT.swift; sourceTree = "<group>"; };
+		9167168D29DA1C1900FCA20E /* PhoneCallResumeUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneCallResumeUseCase.swift; sourceTree = "<group>"; };
+		9167168F29DA1C3D00FCA20E /* DefaultPhoneCallResumeUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultPhoneCallResumeUseCase.swift; sourceTree = "<group>"; };
+		9167169129DA1D8900FCA20E /* PhoneCallResumeRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneCallResumeRepository.swift; sourceTree = "<group>"; };
+		9167169329DA1DDF00FCA20E /* ChatGPTPhoneCallResumeRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatGPTPhoneCallResumeRepository.swift; sourceTree = "<group>"; };
 		91934EBE29D735E90090A95C /* ClientCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientCell.swift; sourceTree = "<group>"; };
 		91934EC029D735FD0090A95C /* ClientList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientList.swift; sourceTree = "<group>"; };
 		91934EC329D737E00090A95C /* ClientListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClientListViewModel.swift; sourceTree = "<group>"; };
 		91934EC529D73B3A0090A95C /* DefaultClientListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultClientListViewModel.swift; sourceTree = "<group>"; };
+		91EE481229D9C06C00B6D9FA /* PhoneCallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneCallView.swift; sourceTree = "<group>"; };
 		D855942229D5C7D50015D18B /* PhoneCallListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneCallListViewModel.swift; sourceTree = "<group>"; };
 		D855942429D5C83D0015D18B /* DefaultPhoneCallListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultPhoneCallListViewModel.swift; sourceTree = "<group>"; };
 		D855942829D5CC6F0015D18B /* DIManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DIManager.swift; sourceTree = "<group>"; };
@@ -149,6 +161,46 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		9167168629DA1A3F00FCA20E /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				9167168729DA1A4F00FCA20E /* ChatGPT */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		9167168729DA1A4F00FCA20E /* ChatGPT */ = {
+			isa = PBXGroup;
+			children = (
+				9167168829DA1A5B00FCA20E /* Model */,
+				9167168929DA1AD000FCA20E /* ChatGPT.swift */,
+			);
+			path = ChatGPT;
+			sourceTree = "<group>";
+		};
+		9167168829DA1A5B00FCA20E /* Model */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		9167168B29DA1B6900FCA20E /* PhoneCallResume */ = {
+			isa = PBXGroup;
+			children = (
+				9167168D29DA1C1900FCA20E /* PhoneCallResumeUseCase.swift */,
+				9167168F29DA1C3D00FCA20E /* DefaultPhoneCallResumeUseCase.swift */,
+			);
+			path = PhoneCallResume;
+			sourceTree = "<group>";
+		};
+		9167168C29DA1B7300FCA20E /* PhoneCallDetail */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = PhoneCallDetail;
+			sourceTree = "<group>";
+		};
 		91934EBC29D735C60090A95C /* ClientList */ = {
 			isa = PBXGroup;
 			children = (
@@ -309,6 +361,7 @@
 			children = (
 				D89FD87A29D2F8D400E9FC2F /* PhoneCallDetail.swift */,
 				D855943029D5E2D90015D18B /* PhoneCallResume.swift */,
+				91EE481229D9C06C00B6D9FA /* PhoneCallView.swift */,
 			);
 			path = View;
 			sourceTree = "<group>";
@@ -381,6 +434,7 @@
 			children = (
 				D8E6A60E29D48F2B00320FBD /* StorageUserListRepository.swift */,
 				D8E6A61E29D498E600320FBD /* StoragePhoneCallListRepository.swift */,
+				9167169329DA1DDF00FCA20E /* ChatGPTPhoneCallResumeRepository.swift */,
 			);
 			path = Repositories;
 			sourceTree = "<group>";
@@ -399,6 +453,8 @@
 		D8E6A60529D48D2E00320FBD /* UseCases */ = {
 			isa = PBXGroup;
 			children = (
+				9167168C29DA1B7300FCA20E /* PhoneCallDetail */,
+				9167168B29DA1B6900FCA20E /* PhoneCallResume */,
 				D8E6A62029D49A7300320FBD /* PhoneCallList */,
 				D8E6A60629D48D4500320FBD /* UserList */,
 			);
@@ -419,6 +475,7 @@
 			children = (
 				D8E6A60C29D48ED500320FBD /* UserListRepository.swift */,
 				D8E6A61A29D4973D00320FBD /* PhoneCallListRepository.swift */,
+				9167169129DA1D8900FCA20E /* PhoneCallResumeRepository.swift */,
 			);
 			path = Repositories;
 			sourceTree = "<group>";
@@ -480,6 +537,7 @@
 		D8F18BFA29D1AEB300B91A31 /* Data */ = {
 			isa = PBXGroup;
 			children = (
+				9167168629DA1A3F00FCA20E /* Network */,
 				D8E6A60129D48BA900320FBD /* Repositories */,
 				D8E6A5E529D4858000320FBD /* Storage */,
 			);
@@ -626,8 +684,12 @@
 				D8E6A60429D48D0100320FBD /* User.swift in Sources */,
 				91934EBF29D735E90090A95C /* ClientCell.swift in Sources */,
 				D8E6A62629D49BBF00320FBD /* PhoneCallRecord.swift in Sources */,
+				9167169029DA1C3D00FCA20E /* DefaultPhoneCallResumeUseCase.swift in Sources */,
+				9167168A29DA1AD000FCA20E /* ChatGPT.swift in Sources */,
 				D89FD87429D2F79F00E9FC2F /* PhoneCallList.swift in Sources */,
+				91EE481329D9C06C00B6D9FA /* PhoneCallView.swift in Sources */,
 				D855943129D5E2D90015D18B /* PhoneCallResume.swift in Sources */,
+				9167169229DA1D8900FCA20E /* PhoneCallResumeRepository.swift in Sources */,
 				D887F70F29D1AC4B0087D619 /* CallCenterView.swift in Sources */,
 				91934EC129D735FD0090A95C /* ClientList.swift in Sources */,
 				D89FD87F29D2F97D00E9FC2F /* DefaultPhoneCallDetailViewModel.swift in Sources */,
@@ -645,6 +707,7 @@
 				D8E6A61929D4945000320FBD /* DateFormatter+User.swift in Sources */,
 				D8E6A61129D48FE500320FBD /* CallCenterError.swift in Sources */,
 				D8E6A60A29D48D8700320FBD /* DefaultGetUserList.swift in Sources */,
+				9167168E29DA1C1900FCA20E /* PhoneCallResumeUseCase.swift in Sources */,
 				D89FD87029D2F68E00E9FC2F /* SidebarView.swift in Sources */,
 				D855942329D5C7D50015D18B /* PhoneCallListViewModel.swift in Sources */,
 				D8E6A60829D48D5900320FBD /* GetUserList.swift in Sources */,
@@ -653,6 +716,7 @@
 				D8E6A61F29D498E600320FBD /* StoragePhoneCallListRepository.swift in Sources */,
 				D8E6A62229D49A8900320FBD /* GetPhoneCallList.swift in Sources */,
 				D8E6A61D29D4977000320FBD /* PhoneCall.swift in Sources */,
+				9167169429DA1DDF00FCA20E /* ChatGPTPhoneCallResumeRepository.swift in Sources */,
 				D8E6A60D29D48ED500320FBD /* UserListRepository.swift in Sources */,
 				D8E6A5F029D4899D00320FBD /* UserError.swift in Sources */,
 				D8E6A61629D493E000320FBD /* PhoneCallDTO.swift in Sources */,

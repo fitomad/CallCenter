@@ -21,7 +21,7 @@ final class OpenAI {
     }
     
     internal func processRequestFor(prompt: String) async throws -> ChatGPTResponse {
-        let chatGRTRequest = ChatGPTRequest(prompt: prompt)
+        let chatGRTRequest = ChatGPTRequest(ask: prompt)
         let data = try? JSONEncoder().encode(chatGRTRequest)
         
         let request = NetworkRequest(httpHeaders: commonHeaders, body: data)

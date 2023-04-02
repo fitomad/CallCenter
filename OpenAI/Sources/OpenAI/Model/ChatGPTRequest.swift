@@ -11,8 +11,9 @@ struct ChatGPTRequest: Encodable {
     let model = Constants.modelChatpGPT
     let messages: [ChatGPTRequest.Message]
     
-    init(prompt: String) {
-        let message = ChatGPTRequest.Message(content: prompt)
+    init(ask prompt: String, as role: ChatGPTRequest.Role = .user, inConversation messages: [ChatGPTRequest.Message] = []) {
+        let message = ChatGPTRequest.Message(role: role.description,
+                                             content: prompt)
         
         self.messages = [
             message
@@ -21,8 +22,25 @@ struct ChatGPTRequest: Encodable {
 }
 
 extension ChatGPTRequest {
+    enum Role: CustomStringConvertible {
+        case assistant
+        case user
+        case system
+        
+        var description: String {
+            switch self {
+                case .assistant:
+                    return Constants.roleAssistant
+                case .user:
+                    return Constants.roleUser
+                case .system:
+                    return Constants.roleSystem
+            }
+        }
+    }
+    
     struct Message: Encodable {
-        let role = Constants.modelChatGPTUser
+        let role: String
         let content: String
     }
 }

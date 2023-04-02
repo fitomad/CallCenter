@@ -14,7 +14,7 @@ struct CallCenterView: View {
         } content: {
             PhoneCallList()
         } detail: {
-            PhoneCallDetail()
+            PhoneCallView()
         }
     }
 }

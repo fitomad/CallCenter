@@ -11,7 +11,8 @@ struct PhoneCallResume: View {
     var body: some View {
         VStack(alignment: .leading) {
             Text("Phone Call Resume")
-                .textStyle(.title)
+                .font(.largeTitle)
+                .foregroundColor(.secondary)
             
             Text("Lorem impsum etx...")
                 .textStyle(.body)

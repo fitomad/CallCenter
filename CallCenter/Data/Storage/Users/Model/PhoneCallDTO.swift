@@ -16,9 +16,9 @@ struct PhoneCallDTO: Decodable, Identifiable {
     
     private enum CodingKeys: String, CodingKey {
         case id
-        case userId
+        case userId = "user-id"
         case overview
-        case createdAt = "created_at"
+        case createdAt = "created-at"
         case duration
     }
 }

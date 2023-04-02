@@ -9,24 +9,9 @@ import SwiftUI
 
 struct PhoneCallDetail: View {
     var body: some View {
-        Text("No phone call selected")
+        Text("Phone call details")
             .font(.largeTitle)
             .foregroundColor(.secondary)
-            .toolbar {
-                Button {
-                    print("detalles")
-                } label: {
-                    Image(systemName: "text.word.spacing")
-                        .font(.body)
-                }
-                
-                Button {
-                    print("detalles")
-                } label: {
-                    Image(systemName: "loupe")
-                        .font(.body)
-                }
-            }
     }
 }
 

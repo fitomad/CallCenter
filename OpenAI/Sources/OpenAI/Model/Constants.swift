@@ -17,5 +17,8 @@ enum Constants {
     static let authorizationHeaderValue = "Bearer"
     
     static let modelChatpGPT = "gpt-3.5-turbo"
-    static let modelChatGPTUser = "user"
+    
+    static let roleUser = "user"
+    static let roleAssistant = "assistant"
+    static let roleSystem = "system"
 }

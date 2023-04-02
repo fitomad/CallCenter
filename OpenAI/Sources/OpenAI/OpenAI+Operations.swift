@@ -8,6 +8,10 @@
 import Foundation
 
 extension OpenAI {
+    func prompt(_ question: String) async throws -> ChatGPTResponse {
+        return try await processRequestFor(prompt: question)
+    }
+    
     func codeSmellsFor(code: String) async throws -> ChatGPTResponse {
         let smellsPrompt = "\(localizedPrompt("PROMPT_CODE_SMELLS")) \(code)"
         
