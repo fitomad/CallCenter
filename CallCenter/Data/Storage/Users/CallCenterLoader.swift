@@ -27,6 +27,38 @@ final class CallCenterLoader {
         return phoneCalls
     }
     
+    func loadTranscriptionFor(phoneCall id: Int) throws -> [Transcription] {
+        let file = "Call-\(id)"
+        
+        guard let transcriptionFileURL = Bundle.main.url(forResource: file, withExtension: "txt") else {
+            throw UserError.fileNotFound
+        }
+        
+        guard let transcription = try? String(contentsOf: transcriptionFileURL, encoding: .utf8) else {
+            throw UserError.decoding
+        }
+        
+        let dialogs = transcription.split(separator: "\n").compactMap{String($0)}
+        
+        let transcriptions = dialogs.compactMap { dialog -> Transcription? in
+            let parts = dialog.split(separator: ":")
+            
+            guard let interlocutor = parts.first,
+                  let content = parts.last
+            else
+            {
+                return nil
+            }
+            
+            let speaker = String(interlocutor) == "Operador" ? Transcription.Interlocutor.agent : Transcription.Interlocutor.client
+            let transcription = Transcription(interlocutor: speaker, content: String(content))
+            
+            return transcription
+        }
+        
+        return transcriptions
+    }
+    
     private func loadFrom<Element: Decodable>(file: String, extension fileExtension: String = "json") throws -> Element {
         guard let jsonFileURL = Bundle.main.url(forResource: file, withExtension: fileExtension) else {
             throw UserError.fileNotFound

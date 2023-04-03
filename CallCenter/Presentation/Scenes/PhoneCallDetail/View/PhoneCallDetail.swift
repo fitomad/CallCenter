@@ -6,12 +6,43 @@
 //
 
 import SwiftUI
+import CallCenterUI
 
 struct PhoneCallDetail: View {
+    @ObservedObject private var viewModel = DefaultPhoneCallDetailViewModel()
+    
     var body: some View {
-        Text("Phone call details")
-            .font(.largeTitle)
-            .foregroundColor(.secondary)
+        ScrollView([ .vertical ], showsIndicators: false) {
+            //VStack(alignment: .leading) {
+                ForEach(viewModel.transcription) { dialog in
+                    Dialog {
+                        Text(dialog.content)
+                            .font(.body)
+                            .multilineTextAlignment(.leading)
+                            .padding(8)
+                            .background(dialog.interlocutor == .agent ? Color.pink : Color.blue)
+                            .foregroundColor(.white)
+                            .cornerRadius(8.0)
+                            .frame(maxWidth: .infinity, alignment: dialog.interlocutor == .agent ? .leading : .trailing)
+                    } avatar: {
+                        Avatar(from: .resource(name: "Mary"))
+                            .frame(width: 50, height: 50)
+                    } details: {
+                        Text("enviado @ 11:32")
+                            .font(.footnote)
+                            .foregroundColor(.secondary)
+                            .padding(.horizontal, 8)
+                    }
+                    .frame(maxHeight: .infinity)
+                    .padding(.vertical, 8)
+                }
+            //}
+            //.fixedSize(horizontal: false, vertical: false)
+            //.frame(maxWidth: .infinity, maxHeight: .infinity)
+        }
+        .onAppear {
+            viewModel.getTranscriptionFor(phoneCall: 1)
+        }
     }
 }
 

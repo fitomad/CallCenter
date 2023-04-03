@@ -7,7 +7,7 @@
 
 import Foundation
 
-extension OpenAI {
+public extension OpenAI {
     func prompt(_ question: String) async throws -> ChatGPTResponse {
         return try await processRequestFor(prompt: question)
     }

@@ -7,15 +7,15 @@
 
 import Foundation
 
-struct ChatGPTResponse: Decodable, Identifiable {
-    let id: String
-    let object: String
-    let model: String
-    let usage: ChatGPTResponse.Usage
-    let choices: [ChatGPTResponse.Choice]
+public struct ChatGPTResponse: Decodable, Identifiable {
+    public let id: String
+    public let object: String
+    public let model: String
+    public let usage: ChatGPTResponse.Usage
+    public let choices: [ChatGPTResponse.Choice]
 }
 
-extension ChatGPTResponse {
+public extension ChatGPTResponse {
     struct Usage: Decodable {
         let promptTokenCount: Int
         let completionTokenCount: Int

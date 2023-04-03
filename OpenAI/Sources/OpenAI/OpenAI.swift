@@ -7,11 +7,11 @@
 
 import Foundation
 
-final class OpenAI {
+public final class OpenAI {
     private let apiKey: String
     private let commonHeaders: [String : String]
     
-    init(key: String) {
+    public init(key: String) {
         self.apiKey = key
         
         self.commonHeaders = [
