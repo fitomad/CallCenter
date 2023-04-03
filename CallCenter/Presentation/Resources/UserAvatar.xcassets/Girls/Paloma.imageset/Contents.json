@@ -1,7 +1,8 @@
 {
-  "colors" : [
+  "images" : [
     {
-      "idiom" : "universal"
+      "filename" : "63.jpg",
+      "idiom" : "mac"
     }
   ],
   "info" : {

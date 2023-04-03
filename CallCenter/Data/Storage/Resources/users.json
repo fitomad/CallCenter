@@ -1,0 +1,62 @@
+[
+    {
+        "id": 0,
+        "name": "Steven Stark",
+        "avatar": "Adam",
+        "phone_number": "+34 634 895 439"
+    },
+    {
+        "id": 1,
+        "name": "Matthew Collins",
+        "avatar": "Alfonso",
+        "phone_number": "+34 640 316 621"
+    },
+    {
+        "id": 2,
+        "name": "Juan Rodriguez",
+        "avatar": "Carlos",
+        "phone_number": "+34 622 976 970"
+    },
+    {
+        "id": 3,
+        "name": "Glenn Smith",
+        "avatar": "Hugo",
+        "phone_number": "+34 672 195 899"
+    },
+    {
+        "id": 4,
+        "name": "David Ramos",
+        "avatar": "Juan",
+        "phone_number": "+34 622 384 127"
+    },
+    {
+        "id": 5,
+        "name": "Emma Carter",
+        "avatar": "Gloria",
+        "phone_number": "+34 625 303 302"
+    },
+    {
+        "id": 6,
+        "name": "Angela Phillips",
+        "avatar": "Mary",
+        "phone_number": "+34 672 325 452"
+    },
+    {
+        "id": 7,
+        "name": "Jo Miller",
+        "avatar": "Noelia",
+        "phone_number": "+34 639 778 901"
+    },
+    {
+        "id": 8,
+        "name": "Angelica Guerrero",
+        "avatar": "Paloma",
+        "phone_number": "+34 638 715 694"
+    },
+    {
+        "id": 9,
+        "name": "Yvonne West",
+        "avatar": "Susana",
+        "phone_number": "+34 662 869 222"
+    }
+]
