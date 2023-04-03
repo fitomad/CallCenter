@@ -13,35 +13,36 @@ struct PhoneCallDetail: View {
     
     var body: some View {
         ScrollView([ .vertical ], showsIndicators: false) {
-            //VStack(alignment: .leading) {
+            LazyVStack(spacing: 16) {
                 ForEach(viewModel.transcription) { dialog in
-                    Dialog {
+                    let avatarResourceName = dialog.interlocutor == .agent ? "Agent" : "Noelia"
+                    let bubleColor = dialog.interlocutor == .agent ? Color.gray : Color.blue
+                    
+                    Dialog(alignment: dialog.interlocutor == .agent ? .leading : .trailing) {
                         Text(dialog.content)
                             .font(.body)
-                            .multilineTextAlignment(.leading)
                             .padding(8)
-                            .background(dialog.interlocutor == .agent ? Color.pink : Color.blue)
+                            .background(bubleColor)
                             .foregroundColor(.white)
                             .cornerRadius(8.0)
                             .frame(maxWidth: .infinity, alignment: dialog.interlocutor == .agent ? .leading : .trailing)
+                            .fixedSize(horizontal: false, vertical: true)
                     } avatar: {
-                        Avatar(from: .resource(name: "Mary"))
+                        Avatar(from: .resource(name: avatarResourceName))
                             .frame(width: 50, height: 50)
                     } details: {
-                        Text("enviado @ 11:32")
+                        Text("Enviado @ 11:32")
                             .font(.footnote)
                             .foregroundColor(.secondary)
                             .padding(.horizontal, 8)
                     }
-                    .frame(maxHeight: .infinity)
                     .padding(.vertical, 8)
                 }
-            //}
-            //.fixedSize(horizontal: false, vertical: false)
-            //.frame(maxWidth: .infinity, maxHeight: .infinity)
+            }
+            .padding(16)
         }
         .onAppear {
-            viewModel.getTranscriptionFor(phoneCall: 1)
+            viewModel.getTranscriptionFor(phoneCall: 2)
         }
     }
 }
