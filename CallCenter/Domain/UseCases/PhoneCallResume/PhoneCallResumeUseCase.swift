@@ -8,5 +8,5 @@
 import Foundation
 
 protocol PhoneCallResumeUseCase {
-    func resumePhoneCall(_ conversation: String) async throws
+    func resumePhoneCall(_ conversation: String) async throws -> String
 }

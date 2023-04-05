@@ -15,10 +15,16 @@ final class ChatGPT {
         self.apiKey = AppConfiguration.apiKeyOpenAI
     }
     
-    func resume(conversation: String) async throws {
+    func resume(phoneCall conversation: String) async throws -> String {
         let resumeConversationPrompt = localizedPrompt("PROMT_RESUME")
         
         let client = OpenAI(key: self.apiKey)
         let response = try await client.prompt(resumeConversationPrompt)
+        
+        guard let choice = response.choices.first else {
+            throw CallCenterError.datasource
+        }
+        
+        return choice.message.content
     }
 }

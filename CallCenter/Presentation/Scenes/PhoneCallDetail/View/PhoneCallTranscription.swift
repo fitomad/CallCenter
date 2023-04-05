@@ -8,8 +8,8 @@
 import SwiftUI
 import CallCenterUI
 
-struct PhoneCallDetail: View {
-    @ObservedObject private var viewModel = DefaultPhoneCallDetailViewModel()
+struct PhoneCallTranscription: View {
+    @ObservedObject private var viewModel = DefaultPhoneCallTranscriptionViewModel()
     
     var body: some View {
         ScrollView([ .vertical ], showsIndicators: false) {
@@ -49,6 +49,6 @@ struct PhoneCallDetail: View {
 
 struct PhoneCallDetail_Previews: PreviewProvider {
     static var previews: some View {
-        PhoneCallDetail()
+        PhoneCallTranscription()
     }
 }

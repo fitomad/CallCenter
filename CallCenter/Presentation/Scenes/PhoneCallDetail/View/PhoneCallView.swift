@@ -18,7 +18,7 @@ struct PhoneCallView: View {
                         .font(.largeTitle)
                         .foregroundColor(.secondary)
                 case .detail:
-                    PhoneCallDetail()
+                    PhoneCallTranscription()
                 case .resume:
                     PhoneCallResume()
             }
@@ -27,14 +27,14 @@ struct PhoneCallView: View {
             Button {
                 self.viewSelector = .resume
             } label: {
-                Image(systemName: "text.word.spacing")
+                Image(systemName: "waveform.path.ecg")
                     .font(.body)
             }
             
             Button {
                 self.viewSelector = .detail
             } label: {
-                Image(systemName: "loupe")
+                Image(systemName: "bubble.left.and.bubble.right")
                     .font(.body)
             }
         }

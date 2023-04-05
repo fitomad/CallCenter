@@ -7,7 +7,7 @@
 
 import Foundation
 
-final class DefaultPhoneCallDetailViewModel: PhoneCallDetailViewModel, ObservableObject {
+final class DefaultPhoneCallTranscriptionViewModel: PhoneCallTranscriptionViewModel, ObservableObject {
     @Published var transcription = [Transcription]()
     
     func getTranscriptionFor(phoneCall id: Int) {

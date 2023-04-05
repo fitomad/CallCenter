@@ -15,11 +15,11 @@ public struct ChatGPTResponse: Decodable, Identifiable {
     public let choices: [ChatGPTResponse.Choice]
 }
 
-public extension ChatGPTResponse {
-    struct Usage: Decodable {
-        let promptTokenCount: Int
-        let completionTokenCount: Int
-        let totalTokens: Int
+extension ChatGPTResponse {
+    public struct Usage: Decodable {
+        public let promptTokenCount: Int
+        public let completionTokenCount: Int
+        public let totalTokens: Int
         
         private enum CodingKeys: String, CodingKey {
             case promptTokenCount = "prompt_tokens"
@@ -28,15 +28,15 @@ public extension ChatGPTResponse {
         }
     }
     
-    struct Message: Decodable {
-        let role: String
-        let content: String
+    public struct Message: Decodable {
+        public let role: String
+        public let content: String
     }
     
-    struct Choice: Decodable {
-        let message: ChatGPTResponse.Message
-        let finishReason: String
-        let index: Int
+    public struct Choice: Decodable {
+        public let message: ChatGPTResponse.Message
+        public let finishReason: String
+        public let index: Int
         
         private enum CodingKeys: String, CodingKey {
             case message

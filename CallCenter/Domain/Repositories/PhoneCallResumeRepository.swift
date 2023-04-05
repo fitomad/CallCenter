@@ -8,5 +8,5 @@
 import Foundation
 
 protocol PhoneCallResumeRepository {
-    func getResumeFrom(phoneCall conversation: String) async throws
+    func getResumeFrom(phoneCall conversation: String) async throws -> String
 }

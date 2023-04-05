@@ -14,7 +14,7 @@ final class DefaultPhoneCallResumeUseCase: PhoneCallResumeUseCase {
         self.repository = repository
     }
     
-    func resumePhoneCall(_ conversation: String) async throws {
+    func resumePhoneCall(_ conversation: String) async throws -> String {
         return try await self.repository.getResumeFrom(phoneCall: conversation)
     }
 }
