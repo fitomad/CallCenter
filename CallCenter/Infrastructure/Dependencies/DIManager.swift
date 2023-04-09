@@ -28,4 +28,14 @@ final class DIManager {
         
         return viewModel
     }
+    
+    static func makePhoneCallResumeDependencies() -> DefaultPhoneCallResumeViewModel {
+        let resumeRepository = ChatGPTPhoneCallResumeRepository()
+        
+        let resumeUseCase = DefaultPhoneCallResumeUseCase(repository: resumeRepository)
+        
+        let viewModel = DefaultPhoneCallResumeViewModel(useCase: resumeUseCase)
+        
+        return viewModel
+    }
 }

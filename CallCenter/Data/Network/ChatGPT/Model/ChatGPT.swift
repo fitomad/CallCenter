@@ -16,7 +16,7 @@ final class ChatGPT {
     }
     
     func resume(phoneCall conversation: String) async throws -> String {
-        let resumeConversationPrompt = localizedPrompt("PROMT_RESUME")
+        let resumeConversationPrompt = localizedPrompt("PROMPT_RESUME")
         
         let client = OpenAI(key: self.apiKey)
         let response = try await client.prompt(resumeConversationPrompt)

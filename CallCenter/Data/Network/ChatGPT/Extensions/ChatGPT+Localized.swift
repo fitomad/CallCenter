@@ -9,6 +9,6 @@ import Foundation
 
 extension ChatGPT {
     func localizedPrompt(_ key: String) -> String {
-        NSLocalizedString(key, tableName: "PROMPTS", comment: "")
+        NSLocalizedString(key, tableName: "Prompts", comment: "")
     }
 }

@@ -106,7 +106,7 @@ extension CallCenterTextStyle {
         var fontWidth: CallCenterTextWidth {
             switch self {
                 case .largeTitle, .title:
-                    return .compressed
+                    return .standard
                 case .body, .note:
                     return .standard
                 case .data:

@@ -27,6 +27,20 @@ final class CallCenterLoader {
         return phoneCalls
     }
     
+    func loadTextFor(phoneCall id: Int) throws -> String {
+        let file = "Call-\(id)"
+        
+        guard let transcriptionFileURL = Bundle.main.url(forResource: file, withExtension: "txt") else {
+            throw UserError.fileNotFound
+        }
+        
+        guard let transcription = try? String(contentsOf: transcriptionFileURL, encoding: .utf8) else {
+            throw UserError.decoding
+        }
+        
+        return transcription
+    }
+    
     func loadTranscriptionFor(phoneCall id: Int) throws -> [Transcription] {
         let file = "Call-\(id)"
         
