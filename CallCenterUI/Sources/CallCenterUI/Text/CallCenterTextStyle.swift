@@ -63,7 +63,6 @@ public struct CallCenterTextStyle: ViewModifier {
             .font(.system(size: self.fontSize, weight: self.weight.fontWeight))
             .fontWidth(self.fontWidth)
             .lineSpacing(self.lineHeight)
-            .foregroundColor(.primary)
     }
 }
 
