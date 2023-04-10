@@ -63,7 +63,6 @@ public struct CallCenterTextStyle: ViewModifier {
             .font(.system(size: self.fontSize, weight: self.weight.fontWeight))
             .fontWidth(self.fontWidth)
             .lineSpacing(self.lineHeight)
-            .foregroundColor(.primary)
     }
 }
 
@@ -106,7 +105,7 @@ extension CallCenterTextStyle {
         var fontWidth: CallCenterTextWidth {
             switch self {
                 case .largeTitle, .title:
-                    return .compressed
+                    return .standard
                 case .body, .note:
                     return .standard
                 case .data:
