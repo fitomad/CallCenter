@@ -19,6 +19,7 @@
 		91B4854829E06A5800F922D8 /* DefaultPhoneCallResumeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91B4854729E06A5800F922D8 /* DefaultPhoneCallResumeViewModel.swift */; };
 		91B4854929E07BC800F922D8 /* Prompts.strings in Resources */ = {isa = PBXBuildFile; fileRef = 91B4854B29E07BC800F922D8 /* Prompts.strings */; };
 		91EE481329D9C06C00B6D9FA /* PhoneCallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91EE481229D9C06C00B6D9FA /* PhoneCallView.swift */; };
+		D81E41A229E97CD800D03841 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = D81E41A429E97CD800D03841 /* Localizable.strings */; };
 		D855942329D5C7D50015D18B /* PhoneCallListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D855942229D5C7D50015D18B /* PhoneCallListViewModel.swift */; };
 		D855942529D5C83D0015D18B /* DefaultPhoneCallListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D855942429D5C83D0015D18B /* DefaultPhoneCallListViewModel.swift */; };
 		D855942929D5CC6F0015D18B /* DIManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D855942829D5CC6F0015D18B /* DIManager.swift */; };
@@ -133,6 +134,8 @@
 		91B4854C29E07BCC00F922D8 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/Prompts.strings; sourceTree = "<group>"; };
 		91C2DBDD29DDCBA600708E6A /* app.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = app.xcconfig; sourceTree = "<group>"; };
 		91EE481229D9C06C00B6D9FA /* PhoneCallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneCallView.swift; sourceTree = "<group>"; };
+		D81E41A329E97CD800D03841 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		D81E41A529E97CDC00D03841 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/Localizable.strings; sourceTree = "<group>"; };
 		D855942229D5C7D50015D18B /* PhoneCallListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneCallListViewModel.swift; sourceTree = "<group>"; };
 		D855942429D5C83D0015D18B /* DefaultPhoneCallListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultPhoneCallListViewModel.swift; sourceTree = "<group>"; };
 		D855942829D5CC6F0015D18B /* DIManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DIManager.swift; sourceTree = "<group>"; };
@@ -672,6 +675,7 @@
 			children = (
 				D887F71029D1AC4C0087D619 /* Assets.xcassets */,
 				D8CF593329D4275400A0A7B5 /* UserAvatar.xcassets */,
+				D81E41A429E97CD800D03841 /* Localizable.strings */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -830,6 +834,7 @@
 				D8CF593429D4275400A0A7B5 /* UserAvatar.xcassets in Resources */,
 				91B4854929E07BC800F922D8 /* Prompts.strings in Resources */,
 				D8637ACD29DAC447006F080C /* Call-2.txt in Resources */,
+				D81E41A229E97CD800D03841 /* Localizable.strings in Resources */,
 				D887F71429D1AC4C0087D619 /* Preview Assets.xcassets in Resources */,
 				D8637ACB29DAC408006F080C /* Call-1.txt in Resources */,
 				D887F71129D1AC4C0087D619 /* Assets.xcassets in Resources */,
@@ -951,6 +956,15 @@
 				91B4854C29E07BCC00F922D8 /* es */,
 			);
 			name = Prompts.strings;
+			sourceTree = "<group>";
+		};
+		D81E41A429E97CD800D03841 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				D81E41A329E97CD800D03841 /* en */,
+				D81E41A529E97CDC00D03841 /* es */,
+			);
+			name = Localizable.strings;
 			sourceTree = "<group>";
 		};
 /* End PBXVariantGroup section */
