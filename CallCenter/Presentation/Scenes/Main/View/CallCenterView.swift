@@ -8,14 +8,23 @@
 import SwiftUI
 
 struct CallCenterView: View {
+    @StateObject private var appState = AppState()
+    
     var body: some View {
         NavigationSplitView {
             SidebarView()
         } content: {
-            PhoneCallList()
+            switch appState.selectedMenu {
+                case .calls:
+                    PhoneCallList()
+                case .clients:
+                    ClientList()
+            }
+            
         } detail: {
             PhoneCallView()
         }
+        .environmentObject(appState)
     }
 }
 

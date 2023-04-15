@@ -8,21 +8,26 @@
 import SwiftUI
 
 struct SidebarView: View {
+    @EnvironmentObject private var appState: AppState
+    
     var body: some View {
         NavigationStack {
             List {
                 Section("SIDEBAR_SECTION_OPERATIONS") {
                     Label("SIDEBAR_MENU_CALLS", systemImage: "phone")
                         .font(.headline)
-                    
+                        .onTapGesture {
+                            appState.selectedMenu = .calls
+                        }
                 }
                 
                 Section("SIDEBAR_SECTION_CLIENTS") {
                     Label("SIDEBAR_MENU_CLIENTS", systemImage: "person")
                         .font(.headline)
+                        .onTapGesture {
+                            appState.selectedMenu = .clients
+                        }
                 }
-                
-                
             }
             .listStyle(.sidebar)
             
