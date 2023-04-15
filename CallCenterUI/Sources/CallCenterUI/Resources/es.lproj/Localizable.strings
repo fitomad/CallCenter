@@ -1,0 +1,9 @@
+/* 
+  Localizable.strings
+  
+
+  Created by Adolfo Vera Blasco on 15/4/23.
+  
+*/
+
+"RESPONSE_WAITING_MESSAGE" = "Esperando la respuesta de ChatGPT.";

@@ -23,7 +23,7 @@ struct PhoneCallResume: View {
     var body: some View {
         ScrollView([ .vertical ], showsIndicators: false) {
             LazyVStack(alignment: .leading) {
-                Response(title: "Phone Call Resume", text: $viewModel.resume, loading: $loadingResume)
+                Response(title: "CALL_RESUME", text: $viewModel.resume, loading: $loadingResume)
                     .padding(8)
                     .onReceive(viewModel.$resume) { resumeValue in
                         if !resumeValue.isEmpty {
@@ -31,7 +31,7 @@ struct PhoneCallResume: View {
                         }
                     }
                 
-                Response(title: "Análisis de sentimiento", text: $viewModel.sentiment, loading: $loadingSentiment)
+                Response(title: "CALL_SENTITMENT", text: $viewModel.sentiment, loading: $loadingSentiment)
                     .padding(8)
                     .onReceive(viewModel.$sentiment) { sentimentValue in
                         if !sentimentValue.isEmpty {
@@ -39,7 +39,7 @@ struct PhoneCallResume: View {
                         }
                     }
                 
-                Response(title: "Acciones para mejorar", text: $viewModel.actionsToImprove, loading: $loadingImprovements)
+                Response(title: "CALL_IMPROVEMENTS", text: $viewModel.actionsToImprove, loading: $loadingImprovements)
                     .padding(8)
                     .onReceive(viewModel.$actionsToImprove) { improvementsValue in
                         if !improvementsValue.isEmpty {
@@ -47,7 +47,7 @@ struct PhoneCallResume: View {
                         }
                     }
                 
-                Response(title: "Calificación de la llamada", text: $viewModel.rating, loading: $loadingRating)
+                Response(title: "CALL_RATING", text: $viewModel.rating, loading: $loadingRating)
                     .padding(8)
                     .onReceive(viewModel.$rating) { ratingValue in
                         if !ratingValue.isEmpty {
@@ -55,7 +55,7 @@ struct PhoneCallResume: View {
                         }
                     }
                 
-                Response(title: "Puntuación de la llamada", text: $viewModel.score, loading: $loadingScore)
+                Response(title: "CALL_SCORE", text: $viewModel.score, loading: $loadingScore)
                     .padding(8)
                     .onReceive(viewModel.$score) { scoreValue in
                         if !scoreValue.isEmpty {
@@ -63,7 +63,7 @@ struct PhoneCallResume: View {
                         }
                     }
                 
-                Response(title: "Productos mencionados", text: $viewModel.productsMentioned, loading: $loadingProductsMentioned)
+                Response(title: "CALL_MENTION", text: $viewModel.productsMentioned, loading: $loadingProductsMentioned)
                     .padding(8)
                     .onReceive(viewModel.$productsMentioned) { mentionedValue in
                         if !mentionedValue.isEmpty {
@@ -71,7 +71,7 @@ struct PhoneCallResume: View {
                         }
                     }
                 
-                Response(title: "Productos interesado", text: $viewModel.productsInterested, loading: $loadingProductsInterested)
+                Response(title: "CALL_INTEREST", text: $viewModel.productsInterested, loading: $loadingProductsInterested)
                     .padding(8)
                     .onReceive(viewModel.$productsInterested) { interestedValue in
                         if !interestedValue.isEmpty {

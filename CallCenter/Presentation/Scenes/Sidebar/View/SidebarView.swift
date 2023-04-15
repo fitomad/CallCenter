@@ -11,14 +11,14 @@ struct SidebarView: View {
     var body: some View {
         NavigationStack {
             List {
-                Section("Operations") {
-                    Label("Phone Calls", systemImage: "phone")
+                Section("SIDEBAR_SECTION_OPERATIONS") {
+                    Label("SIDEBAR_MENU_CALLS", systemImage: "phone")
                         .font(.headline)
                     
                 }
                 
-                Section("Clients") {
-                    Label("My clients", systemImage: "person")
+                Section("SIDEBAR_SECTION_CLIENTS") {
+                    Label("SIDEBAR_MENU_CLIENTS", systemImage: "person")
                         .font(.headline)
                 }
                 

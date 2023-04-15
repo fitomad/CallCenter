@@ -14,7 +14,7 @@ struct PhoneCallView: View {
         Group {
             switch self.viewSelector {
                 case .none:
-                    Text("No phone call selected")
+                    Text("CALL_NO_SELECTED")
                         .font(.largeTitle)
                         .foregroundColor(.secondary)
                 case .detail:

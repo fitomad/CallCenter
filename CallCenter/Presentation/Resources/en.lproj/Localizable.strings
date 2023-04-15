@@ -3,5 +3,27 @@
   CallCenter
 
   Created by Adolfo Vera Blasco on 14/4/23.
-  
 */
+
+"CLIENT_LIST_TITLE" = "Phone calls";
+"CLIENT_LIST_SUBTITLE" = "users assigned";
+"CLIENT_LIST_CLIENTS_LABEL" = "My Clients";
+
+"CALL_RESUME" = "Phone Call Resume";
+"CALL_SENTITMENT" = "Análisis de sentimiento";
+"CALL_IMPROVEMENTS" = "Acciones para mejorar";
+"CALL_RATING" = "Calificación de la llamada";
+"CALL_SCORE" = "Puntuación de la llamada";
+"CALL_MENTION" = "Productos mencionados";
+"CALL_INTEREST" = "Productos interesado";
+
+"CALL_NO_SELECTED" = "No phone call selected";
+
+"CALL_LIST_TITLE" = "Phone calls";
+"CALL_LIST_CALL_LABEL" = "Phone calls";
+"CALL_LIST_RECORDS_LABEL" = "records availables";
+
+"SIDEBAR_SECTION_OPERATIONS" = "Operations";
+"SIDEBAR_MENU_CALLS" = "Phone Calls";
+"SIDEBAR_SECTION_CLIENTS" = "Clients";
+"SIDEBAR_MENU_CLIENTS" = "My clients";

@@ -12,7 +12,7 @@ public struct Response: View {
                 .frame(maxHeight: .infinity)
             
             if isLoading {
-                ProgressView("Waiting for ChatGPT response.")
+                ProgressView(NSLocalizedString("RESPONSE_WAITING_MESSAGE", bundle: .module, comment: ""))
                     .progressViewStyle(.circular)
                     .controlSize(.small)
             } else {
@@ -26,7 +26,8 @@ public struct Response: View {
     }
     
     public init(title: String, text: Binding<String>) {
-        self.init(title: .constant(title), text: text, loading: .constant(false))
+        let localizedTitle = NSLocalizedString(title, comment: "")
+        self.init(title: .constant(localizedTitle), text: text, loading: .constant(false))
     }
     
     public init(title: Binding<String>, text: Binding<String>) {
@@ -34,7 +35,8 @@ public struct Response: View {
     }
     
     public init(title: String, text: Binding<String>, loading: Binding<Bool>) {
-        self.init(title: .constant(title), text: text, loading: loading)
+        let localizedTitle = NSLocalizedString(title, bundle: .main, comment: "")
+        self.init(title: .constant(localizedTitle), text: text, loading: loading)
     }
     
     

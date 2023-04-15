@@ -12,7 +12,7 @@ struct ClientList: View {
     
     var body: some View {
         List {
-            Text("My Clients")
+            Text("CLIENT_LIST_CLIENTS_LABEL")
                 .font(.largeTitle)
                 .fontWeight(.bold)
             
@@ -22,7 +22,7 @@ struct ClientList: View {
                     .padding(.horizontal, 8)
             }
         }
-        .navigationTitle("Phone calls")
+        .navigationTitle("CLIENT_LIST_TITLE")
         .navigationSubtitle("\(viewModel.users.count) users assigned")
         .onAppear {
             try? viewModel.getUserList()

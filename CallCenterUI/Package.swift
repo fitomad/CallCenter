@@ -5,6 +5,7 @@ import PackageDescription
 
 let package = Package(
     name: "CallCenterUI",
+    defaultLocalization: "es",
     platforms: [
         .macOS(.v13),
         .iOS(.v16)
