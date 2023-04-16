@@ -9,6 +9,7 @@ import SwiftUI
 
 struct PhoneCallView: View {
     @State private var viewSelector: PhoneCallView.Kind = .none
+    var phoneCallID: String
     
     var body: some View {
         Group {
@@ -51,6 +52,6 @@ extension PhoneCallView {
 
 struct PhoneCallView_Previews: PreviewProvider {
     static var previews: some View {
-        PhoneCallView()
+        PhoneCallView(phoneCallID: "0")
     }
 }

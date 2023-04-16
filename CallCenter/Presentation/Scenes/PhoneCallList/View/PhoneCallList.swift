@@ -8,10 +8,11 @@
 import SwiftUI
 
 struct PhoneCallList: View {
-    @ObservedObject private var viewModel = DIManager.makePhoneCallListDependencies()
+    @StateObject private var viewModel = DIManager.makePhoneCallListDependencies()
+    @EnvironmentObject private var appState: AppState
     
     var body: some View {
-        List {
+        List(selection: $appState.selectedPhoneCall) {
             Text("CALL_LIST_CALL_LABEL")
                 .font(.largeTitle)
                 .fontWeight(.bold)

@@ -14,4 +14,5 @@ final class AppState: ObservableObject {
     }
     
     @Published var selectedMenu: Menu = .calls
+    @Published var selectedPhoneCall = ""
 }
