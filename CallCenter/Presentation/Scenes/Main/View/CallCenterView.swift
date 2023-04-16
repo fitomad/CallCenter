@@ -8,14 +8,29 @@
 import SwiftUI
 
 struct CallCenterView: View {
+    @StateObject private var appState = AppState()
+    
+    @State private var phoneCall = ""
+    
     var body: some View {
         NavigationSplitView {
             SidebarView()
         } content: {
-            PhoneCallList()
+            switch appState.selectedMenu {
+                case .calls:
+                    PhoneCallList()
+                case .clients:
+                    ClientList()
+            }
+            
         } detail: {
-            PhoneCallView()
+            //PhoneCallView(phoneCallID: appState.selectedPhoneCall)
+            Text(phoneCall)
+                .onReceive(appState.$selectedPhoneCall) { newPhoneCall in
+                    self.phoneCall = newPhoneCall
+                }
         }
+        .environmentObject(appState)
     }
 }
 

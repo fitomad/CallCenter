@@ -9,12 +9,13 @@ import SwiftUI
 
 struct PhoneCallView: View {
     @State private var viewSelector: PhoneCallView.Kind = .none
+    var phoneCallID: String
     
     var body: some View {
         Group {
             switch self.viewSelector {
                 case .none:
-                    Text("No phone call selected")
+                    Text("CALL_NO_SELECTED")
                         .font(.largeTitle)
                         .foregroundColor(.secondary)
                 case .detail:
@@ -51,6 +52,6 @@ extension PhoneCallView {
 
 struct PhoneCallView_Previews: PreviewProvider {
     static var previews: some View {
-        PhoneCallView()
+        PhoneCallView(phoneCallID: "0")
     }
 }
