@@ -9,7 +9,10 @@ import SwiftUI
 import CallCenterUI
 
 struct PhoneCallTranscription: View {
-    @ObservedObject private var viewModel = DefaultPhoneCallTranscriptionViewModel()
+    @StateObject private var viewModel = DefaultPhoneCallTranscriptionViewModel()
+    @EnvironmentObject private var appState: AppState
+    
+    var phoneCallID: Int
     
     var body: some View {
         ScrollView([ .vertical ], showsIndicators: false) {
@@ -42,13 +45,18 @@ struct PhoneCallTranscription: View {
             .padding(16)
         }
         .onAppear {
-            viewModel.getTranscriptionFor(phoneCall: 2)
+            viewModel.getTranscriptionFor(phoneCall: phoneCallID)
+        }
+        .onReceive(appState.$selectedPhoneCall) { newPhoneCallSelected in
+            if let newPhoneCallSelected {
+                self.viewModel.getTranscriptionFor(phoneCall: phoneCallID)
+            }
         }
     }
 }
 
 struct PhoneCallDetail_Previews: PreviewProvider {
     static var previews: some View {
-        PhoneCallTranscription()
+        PhoneCallTranscription(phoneCallID: 0)
     }
 }

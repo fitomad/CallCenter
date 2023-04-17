@@ -9,7 +9,9 @@ import SwiftUI
 import CallCenterUI
 
 struct PhoneCallResume: View {
-    @ObservedObject private var viewModel = DIManager.makePhoneCallResumeDependencies()
+    @StateObject private var viewModel = DIManager.makePhoneCallResumeDependencies()
+    
+    var phoneCallID: Int
     
     @State private var loadingResume = true
     @State private var loadingSentiment = true
@@ -82,13 +84,13 @@ struct PhoneCallResume: View {
             .padding()
         }
         .task {
-            await viewModel.getInformationFor(phoneCall: 2)
+            await viewModel.getInformationFor(phoneCall: phoneCallID)
         }
     }
 }
 
 struct PhoneCallResume_Previews: PreviewProvider {
     static var previews: some View {
-        PhoneCallResume()
+        PhoneCallResume(phoneCallID: 0)
     }
 }

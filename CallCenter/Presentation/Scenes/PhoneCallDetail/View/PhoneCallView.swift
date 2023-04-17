@@ -9,7 +9,14 @@ import SwiftUI
 
 struct PhoneCallView: View {
     @State private var viewSelector: PhoneCallView.Kind = .none
-    var phoneCallID: String
+    
+    var phoneCallID: Int? {
+        didSet {
+            if phoneCallID == nil {
+                self.viewSelector = .none
+            }
+        }
+    }
     
     var body: some View {
         Group {
@@ -19,9 +26,14 @@ struct PhoneCallView: View {
                         .font(.largeTitle)
                         .foregroundColor(.secondary)
                 case .detail:
-                    PhoneCallTranscription()
+                    if let phoneCallID {
+                        PhoneCallTranscription(phoneCallID: phoneCallID)
+                    }
+                        
                 case .resume:
-                    PhoneCallResume()
+                    if let phoneCallID {
+                        PhoneCallResume(phoneCallID: phoneCallID)
+                    }
             }
         }
         .toolbar {
@@ -52,6 +64,6 @@ extension PhoneCallView {
 
 struct PhoneCallView_Previews: PreviewProvider {
     static var previews: some View {
-        PhoneCallView(phoneCallID: "0")
+        PhoneCallView(phoneCallID: 0)
     }
 }

@@ -13,6 +13,7 @@ struct PhoneCall: Identifiable {
     let overview: String
     let createdAt: Date
     let duration: Duration
+    let fileId: Int
     
     var formattedCreatedAtDate: String {
         let dateFormatter = DateFormatter()

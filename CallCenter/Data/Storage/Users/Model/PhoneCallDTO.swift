@@ -13,6 +13,7 @@ struct PhoneCallDTO: Decodable, Identifiable {
     let overview: String
     let createdAt: Date
     let duration: Int
+    let fileId: Int
     
     private enum CodingKeys: String, CodingKey {
         case id
@@ -20,5 +21,6 @@ struct PhoneCallDTO: Decodable, Identifiable {
         case overview
         case createdAt = "created-at"
         case duration
+        case fileId = "call-file-id"
     }
 }
