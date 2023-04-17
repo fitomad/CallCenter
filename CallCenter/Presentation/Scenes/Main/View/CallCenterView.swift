@@ -10,7 +10,7 @@ import SwiftUI
 struct CallCenterView: View {
     @StateObject private var appState = AppState()
     
-    @State private var phoneCall = 0
+    @State private var phoneCall: Int? = nil
     
     var body: some View {
         NavigationSplitView {

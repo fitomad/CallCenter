@@ -25,15 +25,12 @@ struct PhoneCallView: View {
                     Text("CALL_NO_SELECTED")
                         .font(.largeTitle)
                         .foregroundColor(.secondary)
+                    
                 case .detail:
-                    if let phoneCallID {
-                        PhoneCallTranscription(phoneCallID: phoneCallID)
-                    }
+                    PhoneCallTranscription()
                         
                 case .resume:
-                    if let phoneCallID {
-                        PhoneCallResume(phoneCallID: phoneCallID)
-                    }
+                    PhoneCallResume()
             }
         }
         .toolbar {

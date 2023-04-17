@@ -12,8 +12,6 @@ struct PhoneCallTranscription: View {
     @StateObject private var viewModel = DefaultPhoneCallTranscriptionViewModel()
     @EnvironmentObject private var appState: AppState
     
-    var phoneCallID: Int
-    
     var body: some View {
         ScrollView([ .vertical ], showsIndicators: false) {
             LazyVStack(spacing: 16) {
@@ -45,18 +43,20 @@ struct PhoneCallTranscription: View {
             .padding(16)
         }
         .onAppear {
-            viewModel.getTranscriptionFor(phoneCall: phoneCallID)
+            if let selectedPhoneCall = appState.selectedPhoneCall {
+                viewModel.getTranscriptionFor(phoneCall: selectedPhoneCall)
+            }
         }
         .onReceive(appState.$selectedPhoneCall) { newPhoneCallSelected in
             if let newPhoneCallSelected {
-                self.viewModel.getTranscriptionFor(phoneCall: phoneCallID)
+                self.viewModel.getTranscriptionFor(phoneCall: newPhoneCallSelected)
             }
         }
     }
 }
 
-struct PhoneCallDetail_Previews: PreviewProvider {
+struct PhoneCallTranscription_Previews: PreviewProvider {
     static var previews: some View {
-        PhoneCallTranscription(phoneCallID: 0)
+        PhoneCallTranscription()
     }
 }

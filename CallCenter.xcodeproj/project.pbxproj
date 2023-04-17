@@ -26,6 +26,8 @@
 		D8084DC229ED3198005C8DC2 /* Call-3.txt in Resources */ = {isa = PBXBuildFile; fileRef = D8084DBC29ED3198005C8DC2 /* Call-3.txt */; };
 		D8084DC329ED3198005C8DC2 /* Call-4.txt in Resources */ = {isa = PBXBuildFile; fileRef = D8084DBD29ED3198005C8DC2 /* Call-4.txt */; };
 		D8084DC429ED3198005C8DC2 /* Call-8.txt in Resources */ = {isa = PBXBuildFile; fileRef = D8084DBE29ED3198005C8DC2 /* Call-8.txt */; };
+		D81CCB0A29ED9F0300BCDB13 /* CallCenterSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = D81CCB0929ED9F0300BCDB13 /* CallCenterSettings.swift */; };
+		D81CCB0C29ED9F3400BCDB13 /* OpenAISettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D81CCB0B29ED9F3400BCDB13 /* OpenAISettingsView.swift */; };
 		D81E41A229E97CD800D03841 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = D81E41A429E97CD800D03841 /* Localizable.strings */; };
 		D855942329D5C7D50015D18B /* PhoneCallListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D855942229D5C7D50015D18B /* PhoneCallListViewModel.swift */; };
 		D855942529D5C83D0015D18B /* DefaultPhoneCallListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = D855942429D5C83D0015D18B /* DefaultPhoneCallListViewModel.swift */; };
@@ -148,6 +150,8 @@
 		D8084DBC29ED3198005C8DC2 /* Call-3.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = "Call-3.txt"; sourceTree = "<group>"; };
 		D8084DBD29ED3198005C8DC2 /* Call-4.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = "Call-4.txt"; sourceTree = "<group>"; };
 		D8084DBE29ED3198005C8DC2 /* Call-8.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = "Call-8.txt"; sourceTree = "<group>"; };
+		D81CCB0929ED9F0300BCDB13 /* CallCenterSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallCenterSettings.swift; sourceTree = "<group>"; };
+		D81CCB0B29ED9F3400BCDB13 /* OpenAISettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAISettingsView.swift; sourceTree = "<group>"; };
 		D81E41A329E97CD800D03841 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
 		D81E41A529E97CDC00D03841 /* es */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = es; path = es.lproj/Localizable.strings; sourceTree = "<group>"; };
 		D855942229D5C7D50015D18B /* PhoneCallListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneCallListViewModel.swift; sourceTree = "<group>"; };
@@ -320,6 +324,23 @@
 				91C2DBDD29DDCBA600708E6A /* app.xcconfig */,
 			);
 			path = Configuration;
+			sourceTree = "<group>";
+		};
+		D81CCB0729ED9E8E00BCDB13 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				D81CCB0829ED9E9900BCDB13 /* View */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		D81CCB0829ED9E9900BCDB13 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				D81CCB0929ED9F0300BCDB13 /* CallCenterSettings.swift */,
+				D81CCB0B29ED9F3400BCDB13 /* OpenAISettingsView.swift */,
+			);
+			path = View;
 			sourceTree = "<group>";
 		};
 		D855942129D5C7BA0015D18B /* ViewModel */ = {
@@ -690,6 +711,7 @@
 		D8F18BFB29D1AEC600B91A31 /* Scenes */ = {
 			isa = PBXGroup;
 			children = (
+				D81CCB0729ED9E8E00BCDB13 /* Settings */,
 				91934EBC29D735C60090A95C /* ClientList */,
 				D855942E29D5DF190015D18B /* Main */,
 				D89FD87729D2F8A600E9FC2F /* PhoneCallDetail */,
@@ -932,6 +954,7 @@
 				91B4854629E069C400F922D8 /* PhoneCallResumeViewModel.swift in Sources */,
 				D855942529D5C83D0015D18B /* DefaultPhoneCallListViewModel.swift in Sources */,
 				D8FFA36E29E40FAF0054F956 /* PhoneCallProductsMentionedUseCase.swift in Sources */,
+				D81CCB0A29ED9F0300BCDB13 /* CallCenterSettings.swift in Sources */,
 				D8E6A61929D4945000320FBD /* DateFormatter+User.swift in Sources */,
 				D8FFA37929E418C00054F956 /* PhoneCallProductsInterestedRepository.swift in Sources */,
 				D8E6A61129D48FE500320FBD /* CallCenterError.swift in Sources */,
@@ -952,6 +975,7 @@
 				D8E6A62229D49A8900320FBD /* GetPhoneCallList.swift in Sources */,
 				D8FFA38129E425000054F956 /* ChatGPTPhoneCallScoreRepository.swift in Sources */,
 				D8FFA34D29E3F3100054F956 /* PhoneCallResumeOperations.swift in Sources */,
+				D81CCB0C29ED9F3400BCDB13 /* OpenAISettingsView.swift in Sources */,
 				D8E6A61D29D4977000320FBD /* PhoneCall.swift in Sources */,
 				9167169429DA1DDF00FCA20E /* ChatGPTPhoneCallResumeRepository.swift in Sources */,
 				D8E6A60D29D48ED500320FBD /* UserListRepository.swift in Sources */,

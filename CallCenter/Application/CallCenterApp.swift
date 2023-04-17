@@ -13,5 +13,10 @@ struct CallCenterApp: App {
         WindowGroup {
             CallCenterView()
         }
+        
+        Settings {
+            CallCenterSettings()
+                .frame(width: 400, height: 150)
+        }
     }
 }
