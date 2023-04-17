@@ -1,0 +1,12 @@
+Operador: Good morning! Thank you for calling our customer service center. How can I assist you today?
+Cliente: Hi, I want to know what investment options you have available.
+Operador: Sure! We have several investment options available, from savings accounts to investment funds. Can I describe some of our options for you?
+Cliente: Yes, please.
+Operador: We have three options that may interest you. The first is a variable income investment fund, which offers an average return of 8% per year. The second option is a fixed-term deposit certificate, with an annual interest rate of 3%, but with the restriction that the money must remain in the account for a period of 12 months. And the third option is a savings account with a 2% annual interest rate, but with the freedom to withdraw the money at any time.
+Cliente: Wow, what exciting options! 8% average return, amazing! And what's the catch for that 8%? Do you have to have my soul as collateral?
+Operador: (smiling) No, we don't ask for your soul as collateral. The return on the investment fund is based on market fluctuations, so there may be periods when the return is lower than 8%, or even negative. But in the long run, the return is usually around 8%.
+Cliente: I see, thanks for the explanation. And the second option, the fixed-term deposit, does it also have a catch?
+Operador: (laughing) It's not exactly a catch, but as I mentioned earlier, the money must remain in the account for a period of 12 months. If you need to withdraw the money before the time is up, there may be penalties.
+Cliente: I understand. Well, it sounds interesting. Thank you for your help. I will definitely consider these options.
+Operador: Great! If you have any other questions or need more information, please don't hesitate to call us. We're here to help you with whatever you need.
+Cliente: Thank you very much. I definitely will. Have a good day.

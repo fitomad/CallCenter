@@ -1,0 +1,9 @@
+Operador: Good morning! Thank you for calling our customer service center. How can I assist you today?
+Cliente: Hi, I want to transfer 300€ to a friend. I have already been waiting a long time to speak to someone.
+Operador: I'm very sorry for keeping you waiting. I assure you we'll do our best to expedite your request. Can you please provide me with your friend's account number and name?
+Cliente: Yes, of course. The account number is 123456789 and my friend's name is Juan Pérez.
+Operador: Perfect, I have just processed the transfer. Would you like me to send you an email or text message confirmation?
+Cliente: No, thank you. I have already waited too long for this simple task, I don't want to waste any more time. I hope I haven't taken up too much of your valuable time for other important people.
+Operador: Don't worry about that. My job is to assist customers, and I will do my best to help you and any other customer who calls. Is there anything else I can help you with today?
+Cliente: No, that's all. Thank you for your help.
+Operador: You're welcome, and remember that we're always here to help you with anything you need. Have a great day!
