@@ -20,7 +20,8 @@ final class StoragePhoneCallListRepository: PhoneCallListRepository {
                                       userId: dtoPhoneCall.userId,
                                       overview: dtoPhoneCall.overview,
                                       createdAt: dtoPhoneCall.createdAt,
-                                      duration: .seconds(dtoPhoneCall.duration))
+                                      duration: .seconds(dtoPhoneCall.duration),
+                                      fileId: dtoPhoneCall.fileId)
             
             return phoneCall
         }

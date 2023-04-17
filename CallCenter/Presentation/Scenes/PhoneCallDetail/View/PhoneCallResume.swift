@@ -9,7 +9,8 @@ import SwiftUI
 import CallCenterUI
 
 struct PhoneCallResume: View {
-    @ObservedObject private var viewModel = DIManager.makePhoneCallResumeDependencies()
+    @StateObject private var viewModel = DIManager.makePhoneCallResumeDependencies()
+    @EnvironmentObject private var appState: AppState
     
     @State private var loadingResume = true
     @State private var loadingSentiment = true
@@ -82,8 +83,29 @@ struct PhoneCallResume: View {
             .padding()
         }
         .task {
-            await viewModel.getInformationFor(phoneCall: 2)
+            if let selectedPhoneCall = appState.selectedPhoneCall {
+                reset()
+                await viewModel.getInformationFor(phoneCall: selectedPhoneCall)
+            }
         }
+        .onReceive(appState.$selectedPhoneCall) { newPhoneCallSelected in
+            if let newPhoneCallSelected {
+                Task {
+                    reset()
+                    await viewModel.getInformationFor(phoneCall: newPhoneCallSelected)
+                }
+            }
+        }
+    }
+    
+    private func reset() {
+        self.loadingResume.toggle()
+        self.loadingSentiment.toggle()
+        self.loadingImprovements.toggle()
+        self.loadingScore.toggle()
+        self.loadingRating.toggle()
+        self.loadingProductsInterested.toggle()
+        self.loadingProductsMentioned.toggle()
     }
 }
 

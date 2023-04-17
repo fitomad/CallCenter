@@ -9,7 +9,14 @@ import SwiftUI
 
 struct PhoneCallView: View {
     @State private var viewSelector: PhoneCallView.Kind = .none
-    var phoneCallID: String
+    
+    var phoneCallID: Int? {
+        didSet {
+            if phoneCallID == nil {
+                self.viewSelector = .none
+            }
+        }
+    }
     
     var body: some View {
         Group {
@@ -18,8 +25,10 @@ struct PhoneCallView: View {
                     Text("CALL_NO_SELECTED")
                         .font(.largeTitle)
                         .foregroundColor(.secondary)
+                    
                 case .detail:
                     PhoneCallTranscription()
+                        
                 case .resume:
                     PhoneCallResume()
             }
@@ -52,6 +61,6 @@ extension PhoneCallView {
 
 struct PhoneCallView_Previews: PreviewProvider {
     static var previews: some View {
-        PhoneCallView(phoneCallID: "0")
+        PhoneCallView(phoneCallID: 0)
     }
 }

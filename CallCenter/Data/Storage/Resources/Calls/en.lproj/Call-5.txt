@@ -1,0 +1,8 @@
+Cliente: Hello, I remember you talked to me yesterday about investment options. I want to know more about that.
+Operador: Sure! We have several investment options available, from savings accounts to investment funds. Can I describe some of our options for you?
+Cliente: Yes, please.
+Operador: We have three options that may interest you. The first is an equity investment fund, which offers an average return of 8% per year. The second option is a fixed-term deposit certificate, with an interest rate of 3% per year, but with the restriction that the money must remain in the account for a period of 12 months. And the third option is a savings account with an interest rate of 2% per year, but with the freedom to withdraw the money at any time.
+Cliente: Hmm, the investment fund sounds interesting. Can you tell me more about it?
+Operador: Sure, the investment fund invests in a wide variety of stocks and bonds, and seeks to achieve a long-term return of 8% per year. Of course, like any investment, there are certain risks associated with it, but if you are willing to take on some risk in exchange for a higher return, this could be the right product for you.
+Cliente: Okay, that sounds good. How can I sign up for it?
+Operador: I'd be happy to help you with that. I'll need some personal details, such as your full name.

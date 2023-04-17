@@ -68,9 +68,10 @@ extension PhoneCallCell {
         let overview: String
         let createdAt: String
         let duration: String
+        let phoneCallId: Int
         
-        var id: String {
-            return "\(self.name)#\(self.createdAt)#\(self.duration)"
+        var id: Int {
+            return phoneCallId
         }
     }
 }
@@ -81,7 +82,8 @@ struct PhoneCallCell_Previews: PreviewProvider {
                                             avatar: "Adam",
                                             overview: "Esta es una llamada de test para probar la celda de las llamadas telefónicas",
                                             createdAt: "16/08/2023",
-                                            duration: "13 min")
+                                            duration: "13 min",
+                                            phoneCallId: 1)
         
         PhoneCallCell(model: testModel)
     }

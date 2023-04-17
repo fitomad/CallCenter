@@ -25,7 +25,8 @@ final class DefaultPhoneCallListViewModel: PhoneCallListViewModel, ObservableObj
                                                 avatar: record.user.avatarId,
                                                 overview: record.phoneCall.overview,
                                                 createdAt: record.phoneCall.formattedCreatedAtDate,
-                                                duration: record.phoneCall.formattedDuration)
+                                                duration: record.phoneCall.formattedDuration,
+                                                phoneCallId: record.phoneCall.fileId)
                 
                 return model
             }

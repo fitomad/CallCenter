@@ -45,6 +45,7 @@ final class CallCenterLoader {
         let file = "Call-\(id)"
         
         guard let transcriptionFileURL = Bundle.main.url(forResource: file, withExtension: "txt") else {
+            print("🚨 \(file) not found")
             throw UserError.fileNotFound
         }
         

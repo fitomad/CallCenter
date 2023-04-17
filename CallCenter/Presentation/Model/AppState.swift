@@ -13,6 +13,18 @@ final class AppState: ObservableObject {
         case clients
     }
     
-    @Published var selectedMenu: Menu = .calls
-    @Published var selectedPhoneCall = ""
+    @Published var selectedMenu: Menu = .calls {
+        didSet {
+            if selectedMenu == .calls {
+                self.selectedPhoneCall = nil
+            }
+        }
+    }
+    
+    @Published var selectedPhoneCall: Int? = 0
+    
+    func reset() {
+        self.selectedMenu = .calls
+        self.selectedPhoneCall = 0
+    }
 }

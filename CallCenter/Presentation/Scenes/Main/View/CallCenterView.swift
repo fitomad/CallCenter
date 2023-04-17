@@ -10,7 +10,7 @@ import SwiftUI
 struct CallCenterView: View {
     @StateObject private var appState = AppState()
     
-    @State private var phoneCall = ""
+    @State private var phoneCall: Int? = nil
     
     var body: some View {
         NavigationSplitView {
@@ -24,10 +24,11 @@ struct CallCenterView: View {
             }
             
         } detail: {
-            //PhoneCallView(phoneCallID: appState.selectedPhoneCall)
-            Text(phoneCall)
+            PhoneCallView(phoneCallID: phoneCall)
                 .onReceive(appState.$selectedPhoneCall) { newPhoneCall in
-                    self.phoneCall = newPhoneCall
+                    if let newPhoneCall {
+                        self.phoneCall = newPhoneCall
+                    }
                 }
         }
         .environmentObject(appState)

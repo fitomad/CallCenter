@@ -1,0 +1,9 @@
+Operador: Good morning! Thank you for calling our customer service center. How can I assist you today?
+Cliente: Hi, I would like to get more information about the mortgage options you offer.
+Operador: Of course! We have three mortgage options available at the moment. The first one is a fixed-rate mortgage with an interest rate of 3% for 10 years. The second one is a variable-rate mortgage with an initial interest rate of 2.5% and annual adjustments based on the market reference rate. And the third option is a mixed-rate mortgage, with an initial fixed rate of 2.75% for the first five years, and then annual adjustments based on the market reference rate.
+Cliente: Okay, interesting. And what kind of financial situation would I need to have to get one of these mortgages?
+Operador: Well, generally, you would need a good credit history and sufficient income to cover the mortgage payments. Additionally, each mortgage option has specific requirements regarding the down payment and other details. Would you like me to provide more details?
+Cliente: Sure! But first, why are you asking me about my financial situation? Shouldn't you be focused on selling me a mortgage?
+Operador: I'm sorry if I offended you, but we need to know your financial situation in order to offer you the mortgage option that best suits your needs and financial capabilities.
+Cliente: I'm not comfortable sharing personal information with a stranger. I think I'm going to look for another option for my mortgage.
+Operador: I understand your concern, but let me tell you that in our bank, we rigorously protect the privacy and security of our clients. However, if you don't feel comfortable sharing personal information, we respect your decision. If you need more information or have any other questions in the future, don't hesitate to call us. We are here to assist you with anything you need.
