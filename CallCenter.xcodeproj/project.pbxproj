@@ -13,6 +13,8 @@
 		914B4BB329EDCF9800656D51 /* Call-4.txt in Resources */ = {isa = PBXBuildFile; fileRef = 914B4BB529EDCF9800656D51 /* Call-4.txt */; };
 		914B4BB729EDCFC700656D51 /* Call-5.txt in Resources */ = {isa = PBXBuildFile; fileRef = 914B4BB929EDCFC700656D51 /* Call-5.txt */; };
 		914B4BBB29EDD00400656D51 /* Call-6.txt in Resources */ = {isa = PBXBuildFile; fileRef = 914B4BBD29EDD00400656D51 /* Call-6.txt */; };
+		914B4BBF29EDD0C000656D51 /* Call-7.txt in Resources */ = {isa = PBXBuildFile; fileRef = 914B4BC129EDD0C000656D51 /* Call-7.txt */; };
+		914B4BC329EDD13900656D51 /* Call-8.txt in Resources */ = {isa = PBXBuildFile; fileRef = 914B4BC529EDD13900656D51 /* Call-8.txt */; };
 		9167168E29DA1C1900FCA20E /* PhoneCallResumeUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9167168D29DA1C1900FCA20E /* PhoneCallResumeUseCase.swift */; };
 		9167169029DA1C3D00FCA20E /* DefaultPhoneCallResumeUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9167168F29DA1C3D00FCA20E /* DefaultPhoneCallResumeUseCase.swift */; };
 		9167169229DA1D8900FCA20E /* PhoneCallResumeRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9167169129DA1D8900FCA20E /* PhoneCallResumeRepository.swift */; };
@@ -26,8 +28,6 @@
 		91B4854929E07BC800F922D8 /* Prompts.strings in Resources */ = {isa = PBXBuildFile; fileRef = 91B4854B29E07BC800F922D8 /* Prompts.strings */; };
 		91C2BC2429EAF76900F7F330 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91C2BC2329EAF76900F7F330 /* AppState.swift */; };
 		91EE481329D9C06C00B6D9FA /* PhoneCallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91EE481229D9C06C00B6D9FA /* PhoneCallView.swift */; };
-		D8084DC029ED3198005C8DC2 /* Call-7.txt in Resources */ = {isa = PBXBuildFile; fileRef = D8084DBA29ED3198005C8DC2 /* Call-7.txt */; };
-		D8084DC429ED3198005C8DC2 /* Call-8.txt in Resources */ = {isa = PBXBuildFile; fileRef = D8084DBE29ED3198005C8DC2 /* Call-8.txt */; };
 		D81CCB0A29ED9F0300BCDB13 /* CallCenterSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = D81CCB0929ED9F0300BCDB13 /* CallCenterSettings.swift */; };
 		D81CCB0C29ED9F3400BCDB13 /* OpenAISettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D81CCB0B29ED9F3400BCDB13 /* OpenAISettingsView.swift */; };
 		D81E41A229E97CD800D03841 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = D81E41A429E97CD800D03841 /* Localizable.strings */; };
@@ -141,6 +141,10 @@
 		914B4BBA29EDCFCA00656D51 /* es */ = {isa = PBXFileReference; lastKnownFileType = text; name = es; path = "es.lproj/Call-5.txt"; sourceTree = "<group>"; };
 		914B4BBC29EDD00400656D51 /* en */ = {isa = PBXFileReference; lastKnownFileType = text; name = en; path = "en.lproj/Call-6.txt"; sourceTree = "<group>"; };
 		914B4BBE29EDD00700656D51 /* es */ = {isa = PBXFileReference; lastKnownFileType = text; name = es; path = "es.lproj/Call-6.txt"; sourceTree = "<group>"; };
+		914B4BC029EDD0C000656D51 /* en */ = {isa = PBXFileReference; lastKnownFileType = text; name = en; path = "en.lproj/Call-7.txt"; sourceTree = "<group>"; };
+		914B4BC229EDD0C200656D51 /* es */ = {isa = PBXFileReference; lastKnownFileType = text; name = es; path = "es.lproj/Call-7.txt"; sourceTree = "<group>"; };
+		914B4BC429EDD13900656D51 /* en */ = {isa = PBXFileReference; lastKnownFileType = text; name = en; path = "en.lproj/Call-8.txt"; sourceTree = "<group>"; };
+		914B4BC629EDD13D00656D51 /* es */ = {isa = PBXFileReference; lastKnownFileType = text; name = es; path = "es.lproj/Call-8.txt"; sourceTree = "<group>"; };
 		9167168D29DA1C1900FCA20E /* PhoneCallResumeUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneCallResumeUseCase.swift; sourceTree = "<group>"; };
 		9167168F29DA1C3D00FCA20E /* DefaultPhoneCallResumeUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DefaultPhoneCallResumeUseCase.swift; sourceTree = "<group>"; };
 		9167169129DA1D8900FCA20E /* PhoneCallResumeRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneCallResumeRepository.swift; sourceTree = "<group>"; };
@@ -156,8 +160,6 @@
 		91C2BC2329EAF76900F7F330 /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
 		91C2DBDD29DDCBA600708E6A /* app.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = app.xcconfig; sourceTree = "<group>"; };
 		91EE481229D9C06C00B6D9FA /* PhoneCallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneCallView.swift; sourceTree = "<group>"; };
-		D8084DBA29ED3198005C8DC2 /* Call-7.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = "Call-7.txt"; sourceTree = "<group>"; };
-		D8084DBE29ED3198005C8DC2 /* Call-8.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = "Call-8.txt"; sourceTree = "<group>"; };
 		D81CCB0929ED9F0300BCDB13 /* CallCenterSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallCenterSettings.swift; sourceTree = "<group>"; };
 		D81CCB0B29ED9F3400BCDB13 /* OpenAISettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenAISettingsView.swift; sourceTree = "<group>"; };
 		D81E41A329E97CD800D03841 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
@@ -413,8 +415,8 @@
 				914B4BB529EDCF9800656D51 /* Call-4.txt */,
 				914B4BB929EDCFC700656D51 /* Call-5.txt */,
 				914B4BBD29EDD00400656D51 /* Call-6.txt */,
-				D8084DBA29ED3198005C8DC2 /* Call-7.txt */,
-				D8084DBE29ED3198005C8DC2 /* Call-8.txt */,
+				914B4BC129EDD0C000656D51 /* Call-7.txt */,
+				914B4BC529EDD13900656D51 /* Call-8.txt */,
 				914B4BA829EDCA4100656D51 /* Call-1.txt */,
 				914B4BAD29EDCCCA00656D51 /* Call-2.txt */,
 			);
@@ -889,9 +891,9 @@
 			files = (
 				D8E6A5E929D485BF00320FBD /* users.json in Resources */,
 				914B4BB329EDCF9800656D51 /* Call-4.txt in Resources */,
-				D8084DC429ED3198005C8DC2 /* Call-8.txt in Resources */,
+				914B4BC329EDD13900656D51 /* Call-8.txt in Resources */,
 				D8CF593429D4275400A0A7B5 /* UserAvatar.xcassets in Resources */,
-				D8084DC029ED3198005C8DC2 /* Call-7.txt in Resources */,
+				914B4BBF29EDD0C000656D51 /* Call-7.txt in Resources */,
 				914B4BB729EDCFC700656D51 /* Call-5.txt in Resources */,
 				914B4BAF29EDCE4400656D51 /* Call-3.txt in Resources */,
 				91B4854929E07BC800F922D8 /* Prompts.strings in Resources */,
@@ -1067,6 +1069,24 @@
 				914B4BBE29EDD00700656D51 /* es */,
 			);
 			name = "Call-6.txt";
+			sourceTree = "<group>";
+		};
+		914B4BC129EDD0C000656D51 /* Call-7.txt */ = {
+			isa = PBXVariantGroup;
+			children = (
+				914B4BC029EDD0C000656D51 /* en */,
+				914B4BC229EDD0C200656D51 /* es */,
+			);
+			name = "Call-7.txt";
+			sourceTree = "<group>";
+		};
+		914B4BC529EDD13900656D51 /* Call-8.txt */ = {
+			isa = PBXVariantGroup;
+			children = (
+				914B4BC429EDD13900656D51 /* en */,
+				914B4BC629EDD13D00656D51 /* es */,
+			);
+			name = "Call-8.txt";
 			sourceTree = "<group>";
 		};
 		91B4854B29E07BC800F922D8 /* Prompts.strings */ = {

@@ -1,0 +1,9 @@
+Operador: Good morning, Angela! How can I assist you today?
+Cliente: Hi, I'm the same person from last time. I'm still considering investing in your investment fund, but I'm concerned about the guarantee of my investment in case of an economic recession.
+Operador: I understand your concern, Angela. Our investment fund is diversified, which means that we invest in a wide variety of companies and sectors. This helps us minimize risks and maintain a solid performance even during tough economic times.
+Cliente: That sounds good, but I've been hearing some worrying news about a possible recession in the near future.
+Operador: Yes, it's true that there is uncertainty in the market and that there is always a risk associated with any investment. However, it's also important to remember that long-term investment usually has a better and more consistent performance than short-term investment. Additionally, our fund managers are constantly monitoring the market and adjusting our investment portfolio to maximize its long-term profitability.
+Cliente: I understand. I need to think a little more before making a decision, but I appreciate your help in clarifying my doubts.
+Operador: Absolutely, Angela! If you need more information or have any other questions in the future, don't hesitate to call us. We're here to assist you in everything you need.
+Cliente: Thank you very much. I'll think about it a little more and then make a decision.
+Operador: Okay! Have a great day!
