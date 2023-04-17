@@ -5,10 +5,10 @@
   Created by Adolfo Vera Blasco on 3/4/23.
 */
 
-"PROMPT_RESUME" = "Haz un resumen de esta conversación telefónica.";
-"PROMPT_SENTIMENT" = "¿Cuál sería el resultado de un análisis de sentimiento?";
-"PROMPT_IMPROVE" = "¿Qué acciones se pueden tomar para mejorar la relación con este cliente?";
-"PROMPT_RATING" = "¿Ha sido una llamada mala, neutral o buena?";
-"PROMPT_SCORE" = "Puntuar la llamada entre 0 y 10";
-"PROMPT_PRODUCTS_MENTION" = "¿Qué productos ha mencionado?";
-"PROMPT_PRODUCTS_INTEREST" = "¿Por qué productos ha mostrado interés?";
+"PROMPT_RESUME" = "Make a summary of this phone conversation.";
+"PROMPT_SENTIMENT" = "What would be the result of a sentiment analysis?";
+"PROMPT_IMPROVE" = "What actions can be taken to improve the relationship with this customer?";
+"PROMPT_RATING" = "Has the call been bad, neutral, or good?";
+"PROMPT_SCORE" = "Rate the call between 0 and 10.";
+"PROMPT_PRODUCTS_MENTION" = "What products have been mentioned?";
+"PROMPT_PRODUCTS_INTEREST" = "Why has the customer shown interest in these products?";
