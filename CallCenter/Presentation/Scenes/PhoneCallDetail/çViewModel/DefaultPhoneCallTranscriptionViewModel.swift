@@ -12,7 +12,7 @@ final class DefaultPhoneCallTranscriptionViewModel: PhoneCallTranscriptionViewMo
     
     func getTranscriptionFor(phoneCall id: Int) {
         let callCenter = CallCenterLoader()
-        
+
         do {
             self.transcription = try callCenter.loadTranscriptionFor(phoneCall: id)
         } catch let error {

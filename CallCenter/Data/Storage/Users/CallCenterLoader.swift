@@ -27,6 +27,16 @@ final class CallCenterLoader {
         return phoneCalls
     }
     
+    func loadPhoneCall(_ id: Int) throws -> PhoneCallDTO {
+        let phoneCalls = try self.loadPhoneCalls()
+        
+        guard let phoneCall = phoneCalls.filter({ $0.id == id }).first else {
+            throw UserError.fileNotFound
+        }
+        
+        return phoneCall
+    }
+    
     func loadTextFor(phoneCall id: Int) throws -> String {
         let file = "Call-\(id)"
         
