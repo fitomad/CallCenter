@@ -29,6 +29,14 @@ final class DIManager {
         return viewModel
     }
     
+    static func makePhoneCallTranscriptionDependencies() -> DefaultPhoneCallTranscriptionViewModel {
+        let userRepository = StorageUserRepository()
+        let useCase = DefaultPhoneCallTranscriptionUseCase(userRepository: userRepository)
+        let viewModel = DefaultPhoneCallTranscriptionViewModel(useCase: useCase)
+        
+        return viewModel
+    }
+    
     static func makePhoneCallResumeDependencies() -> DefaultPhoneCallResumeViewModel {
         let useCases = DIManager.makePhoneCallResumeOperation()
         let facadeOperations = PhoneCallResumeOperations(useCases: useCases)

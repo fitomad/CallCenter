@@ -9,14 +9,14 @@ import SwiftUI
 import CallCenterUI
 
 struct PhoneCallTranscription: View {
-    @StateObject private var viewModel = DefaultPhoneCallTranscriptionViewModel()
+    @StateObject private var viewModel = DIManager.makePhoneCallTranscriptionDependencies()
     @EnvironmentObject private var appState: AppState
     
     var body: some View {
         ScrollView([ .vertical ], showsIndicators: false) {
             LazyVStack(spacing: 16) {
                 ForEach(viewModel.transcription) { dialog in
-                    let avatarResourceName = dialog.interlocutor == .agent ? "Agent" : "Noelia"
+                    let avatarResourceName = dialog.interlocutor == .agent ? "Agent" : viewModel.clientAvatar
                     let bubleColor = dialog.interlocutor == .agent ? Color.gray : Color.blue
                     
                     Dialog(alignment: dialog.interlocutor == .agent ? .leading : .trailing) {
@@ -45,11 +45,13 @@ struct PhoneCallTranscription: View {
         .onAppear {
             if let selectedPhoneCall = appState.selectedPhoneCall {
                 viewModel.getTranscriptionFor(phoneCall: selectedPhoneCall)
+                viewModel.getUserFor(phoneCall: selectedPhoneCall)
             }
         }
         .onReceive(appState.$selectedPhoneCall) { newPhoneCallSelected in
             if let newPhoneCallSelected {
-                self.viewModel.getTranscriptionFor(phoneCall: newPhoneCallSelected)
+                viewModel.getTranscriptionFor(phoneCall: newPhoneCallSelected)
+                viewModel.getUserFor(phoneCall: newPhoneCallSelected)
             }
         }
     }

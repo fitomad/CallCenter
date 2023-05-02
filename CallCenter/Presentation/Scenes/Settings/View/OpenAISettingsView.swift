@@ -9,6 +9,7 @@ import SwiftUI
 import CallCenterUI
 
 struct OpenAISettingsView: View {
+    @StateObject private var viewModel = DefaultOpenAISettingsViewModel()
     @State private var apiKey = ""
     
     var body: some View {
@@ -17,7 +18,7 @@ struct OpenAISettingsView: View {
                 .textStyle(.title)
                 .padding(.horizontal, 16)
             
-            TextField("Your personal OpenAI API Key", text: $apiKey)
+            TextField("Your personal OpenAI API Key", text: $viewModel.apiKey)
                 .font(.body)
                 .textFieldStyle(.plain)
                 .padding(.horizontal, 16)
@@ -26,6 +27,9 @@ struct OpenAISettingsView: View {
                 .textStyle(.note)
                 .fixedSize(horizontal: false, vertical: true)
                 .padding(.horizontal, 16)
+        }
+        .onAppear {
+            viewModel.loadKey()
         }
     }
 }

@@ -9,6 +9,7 @@ import Foundation
 
 protocol PhoneCallTranscriptionViewModelInput {
     func getTranscriptionFor(phoneCall id: Int)
+    func getUserFor(phoneCall id: Int)
 }
 
 protocol PhoneCallTranscriptionViewModelOutput {
