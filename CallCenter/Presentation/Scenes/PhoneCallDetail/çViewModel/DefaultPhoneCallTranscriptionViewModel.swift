@@ -14,6 +14,10 @@ final class DefaultPhoneCallTranscriptionViewModel: PhoneCallTranscriptionViewMo
         let callCenter = CallCenterLoader()
 
         do {
+            let phoneCall = callCenter.loadPhoneCall(id)
+            phoneCall.userId
+            
+            callCenter.
             self.transcription = try callCenter.loadTranscriptionFor(phoneCall: id)
         } catch let error {
             print(error)
