@@ -12,6 +12,8 @@ struct PhoneCallTranscription: View {
     @StateObject private var viewModel = DIManager.makePhoneCallTranscriptionDependencies()
     @EnvironmentObject private var appState: AppState
     
+    @State private var showTags = false
+    
     var body: some View {
         ScrollView([ .vertical ], showsIndicators: false) {
             LazyVStack(spacing: 16) {
@@ -32,10 +34,7 @@ struct PhoneCallTranscription: View {
                         Avatar(from: .resource(name: avatarResourceName))
                             .frame(width: 50, height: 50)
                     } details: {
-                        Text("Enviado @ 11:32")
-                            .font(.footnote)
-                            .foregroundColor(.secondary)
-                            .padding(.horizontal, 8)
+                        detailsFor(transcription: dialog)
                     }
                     .padding(.vertical, 8)
                 }
@@ -53,6 +52,36 @@ struct PhoneCallTranscription: View {
                 viewModel.getTranscriptionFor(phoneCall: newPhoneCallSelected)
                 viewModel.getUserFor(phoneCall: newPhoneCallSelected)
             }
+        }
+    }
+    
+    @ViewBuilder private func detailsFor(transcription: Transcription) -> some View {
+        if transcription.analysis.containsEntities {
+            HStack(alignment: .center) {
+                Text(transcription.analysis.entities.joined(separator: ", "))
+                    .font(.footnote)
+                    .foregroundColor(.secondary)
+                    .opacity(self.showTags ? 1.0 : 0.0)
+                    .padding(.horizontal, 8)
+                    .animation(.easeIn, value: self.showTags)
+                
+                Circle()
+                    .fill(Color.red)
+                    .frame(width: 8, height: 8)
+                    .onTapGesture {
+                        self.showTags.toggle()
+                    }
+                
+                Text("Enviado @ 11:32")
+                    .font(.footnote)
+                    .foregroundColor(.secondary)
+                    .padding(.horizontal, 8)
+            }
+        } else {
+            Text("Enviado @ 11:32")
+                .font(.footnote)
+                .foregroundColor(.secondary)
+                .padding(.horizontal, 8)
         }
     }
 }
