@@ -12,7 +12,7 @@ final class ChatGPT {
     private let apiKey: String
     
     init() {
-        self.apiKey = AppConfiguration.apiKeyOpenAI
+        self.apiKey = UserDefaults.standard.string(forKey: "APIKeyOpenAI") ?? ""
     }
     
     func resume(phoneCall conversation: String) async throws -> String {
