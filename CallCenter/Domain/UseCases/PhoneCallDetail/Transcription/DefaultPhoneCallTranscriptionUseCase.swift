@@ -21,9 +21,13 @@ final class DefaultPhoneCallTranscriptionUseCase: PhoneCallTranscriptionUseCase 
     func getTranscriptionFor(phoneCall id: Int) throws -> [Transcription] {
         let transcriptions = try callCenter.loadTranscriptionFor(phoneCall: id)
         
-        for var transciption in transcriptions {
+        for transciption in transcriptions {
             if let tags = performAnalysisFor(text: transciption.content) {
-                transciption.analysis = Transcription.Analysis(entities: tags)
+                transciption.analysis.entities.append(contentsOf: tags)
+            }
+            
+            if let detections = performDataDetection(in: transciption.content) {
+                transciption.analysis.entities.append(contentsOf: detections)
             }
         }
         
@@ -57,5 +61,35 @@ final class DefaultPhoneCallTranscriptionUseCase: PhoneCallTranscriptionUseCase 
         }
         
         return foundedTags
+    }
+    
+    private func performDataDetection(in text: String) -> [String]? {
+        let selectedTypes: NSTextCheckingResult.CheckingType = [
+            .phoneNumber,
+            .link
+        ]
+        
+        var foundedData: [String]? = nil
+        
+        if let detector = try? NSDataDetector(types: selectedTypes.rawValue) {
+            let results = detector.matches(in: text, range: NSMakeRange(0, text.count))
+            
+            if !results.isEmpty {
+                foundedData = [String]()
+            }
+            
+            for result in results {
+                switch result.resultType {
+                    case .phoneNumber where result.phoneNumber != nil:
+                        foundedData?.append(result.phoneNumber!)
+                    case .link where result.url != nil:
+                        foundedData?.append(result.url!.relativeString)
+                    default:
+                        print("Other relevant information of type \(result.resultType) founded")
+                }
+            }
+        }
+            
+        return foundedData
     }
 }
