@@ -5,10 +5,10 @@
   Created by Adolfo Vera Blasco on 3/4/23.
 */
 
-"PROMPT_RESUME" = "Make a summary of this phone conversation.";
-"PROMPT_SENTIMENT" = "What would be the result of a sentiment analysis?";
-"PROMPT_IMPROVE" = "What actions can be taken to improve the relationship with this customer?";
-"PROMPT_RATING" = "Has the call been bad, neutral, or good?";
-"PROMPT_SCORE" = "Rate the call between 0 and 10.";
-"PROMPT_PRODUCTS_MENTION" = "What products have been mentioned?";
-"PROMPT_PRODUCTS_INTEREST" = "Why has the customer shown interest in these products?";
+"PROMPT_RESUME" = "Make a summary of this phone conversation. Text is delimited by characters ---";
+"PROMPT_SENTIMENT" = "What would be the result of a sentiment analysis? Text is delimited by characters ---";
+"PROMPT_IMPROVE" = "What actions can be taken to improve the relationship with this customer? Text is delimited by characters ---";
+"PROMPT_RATING" = "Has the call been bad, neutral, or good? Text is delimited by characters ---";
+"PROMPT_SCORE" = "Rate the call between 0 and 10. Text is delimited by characters ---";
+"PROMPT_PRODUCTS_MENTION" = "What products have been mentioned? Text is delimited by characters ---";
+"PROMPT_PRODUCTS_INTEREST" = "Why has the customer shown interest in these products? Text is delimited by characters ---";

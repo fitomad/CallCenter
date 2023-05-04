@@ -17,7 +17,7 @@ final class ChatGPT {
     
     func resume(phoneCall conversation: String) async throws -> String {
         let resumeConversationPrompt = localizedPrompt("PROMPT_RESUME")
-        let resumeConversation = "\(resumeConversationPrompt)\n\n\(conversation)"
+        let resumeConversation = "\(resumeConversationPrompt)\n\n---\(conversation)---"
         
         let result = try await self.prompt(resumeConversation)
         
@@ -26,7 +26,7 @@ final class ChatGPT {
     
     func sentimentFor(phoneCall conversation: String) async throws -> String {
         let sentimentPrompt = localizedPrompt("PROMPT_SENTIMENT")
-        let sentimentConversation = "\(sentimentPrompt)\n\n\(conversation)"
+        let sentimentConversation = "\(sentimentPrompt)\n\n---\(conversation)---"
         
         let result = try await self.prompt(sentimentConversation)
         
@@ -35,7 +35,7 @@ final class ChatGPT {
     
     func improvementsFor(phoneCall conversation: String) async throws -> String {
         let improvementsPrompt = localizedPrompt("PROMPT_IMPROVE")
-        let improvementConversation = "\(improvementsPrompt)\n\n\(conversation)"
+        let improvementConversation = "\(improvementsPrompt)\n\n---\(conversation)---"
         
         let result = try await self.prompt(improvementConversation)
         
@@ -44,7 +44,7 @@ final class ChatGPT {
     
     func ratingFor(phoneCall conversation: String) async throws -> String {
         let ratingPrompt = localizedPrompt("PROMPT_RATING")
-        let rateConversation = "\(ratingPrompt)\n\n\(conversation)"
+        let rateConversation = "\(ratingPrompt)\n\n---\(conversation)---"
         
         let result = try await self.prompt(rateConversation)
         
@@ -53,7 +53,7 @@ final class ChatGPT {
     
     func scoreFor(phoneCall conversation: String) async throws -> String {
         let scorePrompt = localizedPrompt("PROMPT_SCORE")
-        let scoreConversation = "\(scorePrompt)\n\n\(conversation)"
+        let scoreConversation = "\(scorePrompt)\n\n---\(conversation)---"
         
         let result = try await self.prompt(scoreConversation)
         
@@ -62,7 +62,7 @@ final class ChatGPT {
     
     func mentionedProducts(in conversation: String) async throws -> String {
         let mentionedProductsPrompt = localizedPrompt("PROMPT_PRODUCTS_MENTION")
-        let mentionedProductsConversation = "\(mentionedProductsPrompt)\n\n\(conversation)"
+        let mentionedProductsConversation = "\(mentionedProductsPrompt)\n\n---\(conversation)---"
         
         let result = try await self.prompt(mentionedProductsConversation)
         
@@ -71,7 +71,7 @@ final class ChatGPT {
     
     func interestedProducts(in conversation: String) async throws -> String {
         let interestedProductsPrompt = localizedPrompt("PROMPT_PRODUCTS_INTEREST")
-        let interestedProductsConversation = "\(interestedProductsPrompt)\n\n\(conversation)"
+        let interestedProductsConversation = "\(interestedProductsPrompt)\n\n---\(conversation)---"
         
         let result = try await self.prompt(interestedProductsConversation)
         
