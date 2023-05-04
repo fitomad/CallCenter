@@ -80,10 +80,20 @@ final class DefaultPhoneCallTranscriptionUseCase: PhoneCallTranscriptionUseCase 
             
             for result in results {
                 switch result.resultType {
-                    case .phoneNumber where result.phoneNumber != nil:
-                        foundedData?.append(result.phoneNumber!)
-                    case .link where result.url != nil:
-                        foundedData?.append(result.url!.relativeString)
+                    case .phoneNumber:
+                        if let phoneNumber = result.phoneNumber {
+                            foundedData?.append(phoneNumber)
+                        }
+                    case .link:
+                        if let detectedURL = result.url, let scheme = detectedURL.scheme {
+                            var uri = detectedURL.absoluteString
+                            
+                            if scheme.starts(with: "mailto") {
+                                uri.replace("mailto:", with: "")
+                            }
+                            
+                            foundedData?.append(uri)
+                        }
                     default:
                         print("Other relevant information of type \(result.resultType) founded")
                 }
