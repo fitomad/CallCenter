@@ -5,7 +5,7 @@ Cliente: Well, I bought one of your brand's printers a month and a half ago and 
 Operador: I understand, I'm sorry to hear that you're having problems with the printer. Have you tried any solutions on your own, such as restarting the printer or computer?
 Cliente: Yes, I have already tried restarting both several times and I have also tried reinstalling the printer driver, but nothing works.
 Operador: I see. In this case, could you please provide me with the serial number of the printer and your contact information so that we can resolve the issue?
-Cliente: Yes, of course. The serial number is 123456789 and my contact information is my email john.doe@email.com and my phone number is 555-123-4567.
+Cliente: Yes, of course. The serial number is FVF0MIP04N and my contact information is my email john.doe@email.com and my phone number is 555-123-4567.
 Operador: Perfect, thank you for providing that information. What I'm going to do is transfer you to our technical team so that they can help you solve the problem as soon as possible. Is it okay if we send you an email with the details of your case and the tracking number?
 Cliente: Yes, please. Thank you very much.
 Operador: You're welcome. Thank you for contacting us and I hope we can resolve your problem as soon as possible. If you have any other questions, please don't hesitate to call us again. Have a good day.

@@ -5,7 +5,7 @@ Cliente: Bueno, compré una impresora de su marca hace un mes y medio y estaba f
 Operador: Entiendo, lamento escuchar que está teniendo problemas con la impresora. ¿Ha intentado alguna solución por su cuenta, como reiniciar la impresora o la computadora?
 Cliente: Sí, ya intenté reiniciar ambas cosas varias veces y también he intentado volver a instalar el controlador de la impresora, pero nada funciona.
 Operador: Entiendo. En este caso, ¿me podría proporcionar el número de serie de la impresora y su información de contacto para que podamos resolver el problema?
-Cliente: Sí, por supuesto. El número de serie es 123456789 y mi información de contacto es mi correo electrónico john.doe@email.com y mi número de teléfono es 555-123-4567.
+Cliente: Sí, por supuesto. El número de serie es FVF0MIP04N y mi información de contacto es mi correo electrónico john.doe@email.com y mi número de teléfono es 555-123-4567.
 Operador: Perfecto, gracias por proporcionar esa información. Lo que voy a hacer es transferirlo a nuestro equipo técnico para que puedan ayudarlo a solucionar el problema lo más pronto posible. ¿Le parece bien si le enviamos un correo electrónico con los detalles de su caso y el número de seguimiento?
 Cliente: Sí, por favor. Muchas gracias.
 Operador: De nada. Le agradezco por contactarnos y espero que podamos resolver su problema lo más pronto posible. Si tiene alguna otra pregunta, no dude en llamarnos de nuevo. Que tenga un buen día.
