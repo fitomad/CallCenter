@@ -40,6 +40,8 @@ final class DefaultPhoneCallResumeViewModel: ObservableObject, PhoneCallResumeVi
             self.score = try await score
             self.productsMentioned = try await mentioned
             self.productsInterested = try await interested
+        } catch CallCenterError.invalidAPIKey {
+            
         } catch let error {
             
         }

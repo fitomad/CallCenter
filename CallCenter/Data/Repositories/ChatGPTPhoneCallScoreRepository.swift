@@ -9,9 +9,13 @@ import Foundation
 
 final class ChatGPTPhoneCallScoreRepository: PhoneCallScoreRepository {
     func getScoreFor(phoneCall conversation: String) async throws -> String {
-        let client = ChatGPT()
-        let response = try await client.scoreFor(phoneCall: conversation)
-        
-        return response
+        do {
+            let client = try ChatGPT()
+            let response = try await client.scoreFor(phoneCall: conversation)
+            
+            return response
+        } catch ChatGPT.Failure.invalidAPIKey {
+            throw CallCenterError.invalidAPIKey
+        }
     }
 }

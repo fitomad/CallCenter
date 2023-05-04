@@ -9,9 +9,13 @@ import Foundation
 
 final class ChatGPTPhoneCallResumeRepository: PhoneCallResumeRepository {
     func getResumeFrom(phoneCall conversation: String) async throws -> String {
-        let client = ChatGPT()
-        let response = try await client.resume(phoneCall: conversation)
-        
-        return response
+        do {
+            let client = try ChatGPT()
+            let response = try await client.resume(phoneCall: conversation)
+            
+            return response
+        } catch ChatGPT.Failure.invalidAPIKey {
+            throw CallCenterError.invalidAPIKey
+        }
     }
 }

@@ -9,9 +9,13 @@ import Foundation
 
 final class ChatGPTPhoneCallProductsInterestedRepository: PhoneCallProductsInterestedRepository {
     func getProductsInterested(in phoneCall: String) async throws -> String {
-        let client = ChatGPT()
-        let response = try await client.interestedProducts(in: phoneCall)
-        
-        return response
+        do {
+            let client = try ChatGPT()
+            let response = try await client.interestedProducts(in: phoneCall)
+            
+            return response
+        } catch ChatGPT.Failure.invalidAPIKey {
+            throw CallCenterError.invalidAPIKey
+        }
     }
 }

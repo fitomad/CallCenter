@@ -9,10 +9,18 @@ import Foundation
 import OpenAI
 
 final class ChatGPT {
+    enum Failure: Error {
+        case invalidAPIKey
+    }
+    
     private let apiKey: String
     
-    init() {
-        self.apiKey = UserDefaults.standard.string(forKey: "APIKeyOpenAI") ?? ""
+    init() throws {
+        guard let openAIKey = UserDefaults.standard.string(forKey: "APIKeyOpenAI") else {
+            throw ChatGPT.Failure.invalidAPIKey
+        }
+        
+        self.apiKey = openAIKey
     }
     
     func resume(phoneCall conversation: String) async throws -> String {
