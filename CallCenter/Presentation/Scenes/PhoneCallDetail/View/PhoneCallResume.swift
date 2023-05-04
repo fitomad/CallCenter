@@ -82,6 +82,13 @@ struct PhoneCallResume: View {
             }
             .padding()
         }
+        .alert("CALL_ERROR_MESSAGE", isPresented: $viewModel.showAlertView) {
+            Button(role: .cancel) {
+                viewModel.showAlertView = false
+            } label: {
+                Text("OK")
+            }
+        }
         .task {
             if let selectedPhoneCall = appState.selectedPhoneCall {
                 reset()

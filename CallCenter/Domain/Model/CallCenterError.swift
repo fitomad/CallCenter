@@ -9,4 +9,5 @@ import Foundation
 
 enum CallCenterError: Error {
     case datasource
+    case invalidAPIKey
 }

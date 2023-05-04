@@ -16,6 +16,8 @@ final class DefaultPhoneCallResumeViewModel: ObservableObject, PhoneCallResumeVi
     @Published var productsMentioned = ""
     @Published var productsInterested = ""
     
+    @Published var showAlertView = false
+    
     private let useCase: PhoneCallResumeOperations
     
     init(useCase: PhoneCallResumeOperations) {
@@ -40,6 +42,8 @@ final class DefaultPhoneCallResumeViewModel: ObservableObject, PhoneCallResumeVi
             self.score = try await score
             self.productsMentioned = try await mentioned
             self.productsInterested = try await interested
+        } catch CallCenterError.invalidAPIKey {
+            showAlertView = true
         } catch let error {
             
         }
