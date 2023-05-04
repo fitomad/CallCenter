@@ -16,6 +16,7 @@
 "CALL_SCORE" = "Puntuación de la llamada";
 "CALL_MENTION" = "Productos mencionados";
 "CALL_INTEREST" = "Productos en los que está interesado";
+"CALL_ERROR_MESSAGE" = "Debe indicar su API Key de OpenAI para poder operar con ChatGPT. Diríjase al menú CallCenter > Ajustes y escriba una API Key válida. Más información en el sitio web de OpenAI";
 
 "CALL_NO_SELECTED" = "Ninguna llamada seleccionada";
 

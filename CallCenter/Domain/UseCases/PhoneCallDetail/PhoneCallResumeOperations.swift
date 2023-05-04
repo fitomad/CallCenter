@@ -30,6 +30,8 @@ final class PhoneCallResumeOperations {
         do {
             let text = try getTranscriptionFrom(phoneCall: id)
             resume = try await self.useCases.resumeUseCase.resumePhoneCall(text)
+        } catch let callCenterError as CallCenterError where callCenterError == .invalidAPIKey {
+            throw callCenterError
         } catch let error {
             resume = "🚨 \(error.localizedDescription)"
         }
@@ -43,6 +45,8 @@ final class PhoneCallResumeOperations {
         do {
             let text = try getTranscriptionFrom(phoneCall: id)
             sentiment = try await self.useCases.sentimentUseCase.getSentimentFor(phoneCall: text)
+        } catch let callCenterError as CallCenterError where callCenterError == .invalidAPIKey {
+            throw callCenterError
         } catch let error {
             sentiment = "🚨 \(error.localizedDescription)"
         }
@@ -56,6 +60,8 @@ final class PhoneCallResumeOperations {
         do {
             let text = try getTranscriptionFrom(phoneCall: id)
             improvements = try await self.useCases.improvementUseCase.getImprovementsFor(phoneCall: text)
+        } catch let callCenterError as CallCenterError where callCenterError == .invalidAPIKey {
+            throw callCenterError
         } catch let error {
             improvements = "🚨 \(error.localizedDescription)"
         }
@@ -69,6 +75,8 @@ final class PhoneCallResumeOperations {
         do {
             let text = try getTranscriptionFrom(phoneCall: id)
             rating = try await self.useCases.ratingUseCase.getRatingFor(phoneCall: text)
+        } catch let callCenterError as CallCenterError where callCenterError == .invalidAPIKey {
+            throw callCenterError
         } catch let error {
             rating = "🚨 \(error.localizedDescription)"
         }
@@ -82,6 +90,8 @@ final class PhoneCallResumeOperations {
         do {
             let text = try getTranscriptionFrom(phoneCall: id)
             score = try await self.useCases.scoreUseCase.getScoreFor(phoneCall: text)
+        } catch let callCenterError as CallCenterError where callCenterError == .invalidAPIKey {
+            throw callCenterError
         } catch let error {
             score = "🚨 \(error.localizedDescription)"
         }
@@ -95,6 +105,8 @@ final class PhoneCallResumeOperations {
         do {
             let text = try getTranscriptionFrom(phoneCall: phoneCall)
             mentioned = try await self.useCases.productsMentionedUseCase.getProductsMentioned(in: text)
+        } catch let callCenterError as CallCenterError where callCenterError == .invalidAPIKey {
+            throw callCenterError
         } catch let error {
             mentioned = "🚨 \(error.localizedDescription)"
         }
@@ -108,6 +120,8 @@ final class PhoneCallResumeOperations {
         do {
             let text = try getTranscriptionFrom(phoneCall: phoneCall)
             mentioned = try await self.useCases.productsInterestedUseCase.getProductsInterested(in: text)
+        } catch let callCenterError as CallCenterError where callCenterError == .invalidAPIKey {
+            throw callCenterError
         } catch let error {
             mentioned = "🚨 \(error.localizedDescription)"
         }

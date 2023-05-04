@@ -16,7 +16,9 @@ final class ChatGPT {
     private let apiKey: String
     
     init() throws {
-        guard let openAIKey = UserDefaults.standard.string(forKey: "APIKeyOpenAI") else {
+        guard let openAIKey = UserDefaults.standard.string(forKey: "APIKeyOpenAI"),
+              !openAIKey.isEmpty
+        else {
             throw ChatGPT.Failure.invalidAPIKey
         }
         
