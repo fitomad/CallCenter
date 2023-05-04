@@ -35,17 +35,6 @@ public struct CallCenterTextStyle: ViewModifier {
         }
     }
     
-    private var fontWidth: Font.Width {
-        switch width {
-            case .expanded:
-                return .expanded
-            case .standard:
-                return .standard
-            case .compressed:
-                return .compressed
-        }
-    }
-    
     public init(_ size: CallCenterTextSize = .regular, weight: CallCenterTextWeight = .regular, width: CallCenterTextWidth = .standard){
         self.size = size
         self.weight = weight
@@ -61,7 +50,6 @@ public struct CallCenterTextStyle: ViewModifier {
     public func body(content: Content) -> some View {
         content
             .font(.system(size: self.fontSize, weight: self.weight.fontWeight))
-            .fontWidth(self.fontWidth)
             .lineSpacing(self.lineHeight)
     }
 }

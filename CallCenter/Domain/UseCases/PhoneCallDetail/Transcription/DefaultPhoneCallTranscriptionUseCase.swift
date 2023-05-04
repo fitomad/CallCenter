@@ -89,7 +89,7 @@ final class DefaultPhoneCallTranscriptionUseCase: PhoneCallTranscriptionUseCase 
                             var uri = detectedURL.absoluteString
                             
                             if scheme.starts(with: "mailto") {
-                                uri.replace("mailto:", with: "")
+                                uri = uri.replacingOccurrences(of: "mailto:", with: "")
                             }
                             
                             foundedData?.append(uri)
